@@ -12,18 +12,18 @@
 
 The purpose of these questions is to gather some basic information about the interviewee.
 
-•	What is your name? How old are you? What do you do?
+• What is your name? How old are you? What do you do?
 
 **Exploring the problem**
 
 Asking these questions will help us clarify the relationship between the problem and the interviewee, understand their behavior and feelings about the situation, and gain insight into how it affects them.
 
-•	Can you describe your typical process for disposing of clothes you no longer need?/n
-•	How often do you find yourself getting rid of clothing items?
-•	Are you aware of the environmental impact of discarding clothes in landfills? If so, what are your thoughts on this issue?
-•	Have you ever considered donating or repurposing clothes instead of throwing them away? Why or why not?
-•	Are you aware of any organizations or charities in Bogotá that accept clothing donations for reuse or repurposing?
-•	What motivates you to donate clothes, if at all? What are some barriers that prevent you from doing so?
+• Can you describe your typical process for disposing of clothes you no longer need?  
+• How often do you find yourself getting rid of clothing items?  
+• Are you aware of the environmental impact of discarding clothes in landfills? If so, what are your thoughts on this issue?  
+• Have you ever considered donating or repurposing clothes instead of throwing them away? Why or why not?  
+• Are you aware of any organizations or charities in Bogotá that accept clothing donations for reuse or repurposing?  
+• What motivates you to donate clothes, if at all? What are some barriers that prevent you from doing so?  
 
 **Exploring potential solutions**
 
