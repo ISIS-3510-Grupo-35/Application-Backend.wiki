@@ -18,7 +18,7 @@ The purpose of these questions is to gather some basic information about the int
 
 Asking these questions will help us clarify the relationship between the problem and the interviewee, understand their behavior and feelings about the situation, and gain insight into how it affects them.
 
-•	Can you describe your typical process for disposing of clothes you no longer need?
+•	Can you describe your typical process for disposing of clothes you no longer need?//
 •	How often do you find yourself getting rid of clothing items?
 •	Are you aware of the environmental impact of discarding clothes in landfills? If so, what are your thoughts on this issue?
 •	Have you ever considered donating or repurposing clothes instead of throwing them away? Why or why not?
