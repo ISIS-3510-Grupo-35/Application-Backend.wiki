@@ -1,5 +1,5 @@
-Interview template
-Idea: University gastronomic offer
+# Interview template
+# Idea: University gastronomic offer
 
 **Introduction**
 Interviewer Introduction: Hi, my name is Tomas Angel, and I’m working on a project for one of my classes. Our main focus at the moment is to solve a specific problem for students and faculty so that they can discover dining options around our university. I’d love to get your feedback and insights to make sure we build something useful for the community.
@@ -39,6 +39,10 @@ Dislikes: He feels that most places “dont cater to his caloric necessities”.
 * _Do you feel there’s something missing in the current dining scene around the university?_ If so, what? As previously said, he says there is a very diverse gastronomic offer on and around campus and he thinks there is no particular food missing on campus. For him, most meals have a lot of sides and are mostly based on potatoes and rice but not a great amount of protein (which is an important factor for him). He describes the dishes on and around campus to have a third of vegetables, a third of carbohydrates and a third of proteins when he looks for dishes in which half of the plate is protein.
 * _Do you feel that a loyalty card is an important feature for you to frequent a restaurant or establishment?_ Yes, absolutely. It does help to get rewards when eating frequently in the same place. However, loyalty cards would only really work for places that you really like and frequent. There is no use on loyalty cards from places that you won’t complete. 
 
+
+***
+
+
 **Insights found**
 
 **1. Nutritional Needs and Preferences:**
@@ -53,3 +57,11 @@ Price is an important factor for Adrian when choosing where to eat. He values da
 **4. Loyalty Programs as a Motivator:**
 Adrian views loyalty cards as a significant incentive to frequent a restaurant. He appreciates the rewards that come with loyalty programs, but only if they are for places he regularly visits and enjoys. Some people could sometimes carry loyalty cards from different establishments, making it difficult to keep track of all the different establishments that have this type of features.
 
+
+***
+
+# Situations following the "What", "How", "Why" methodology
+
+|Situation|What|How|Why|Who|
+|-|-|-|-|-|
+|1. Long lines at the Cafeteria|A group of students is standing in a long line at the university's main cafeteria during lunchtime. Some students are holding trays, while others are scrolling through their phones or chatting with friends. The cafeteria is bustling with noise, and the aroma of food fills the air.|The students appear to be a bit impatient, frequently shifting their weight from one foot to the other and occasionally glancing at the food options ahead. Some are smiling and laughing with friends, while others look tired or frustrated. The long wait seems to be affecting them negatively, causing a mix of boredom and mild irritation.|These students are likely in line because the cafeteria is one of the more affordable and convenient options on campus, especially during peak hours. The wait might be long because it’s a popular spot, and they are willing to endure the inconvenience because it offers meals that are familiar, quick, and generally reliable. Their reactions suggest that while they value the cafeteria, they are frustrated by the inefficiency and the time it takes to get their food.|The students in this scenario are likely a mix of undergraduates, possibly in their first or second year, who are budget-conscious and rely on the cafeteria for regular meals. They may come from diverse backgrounds, but share a common need for affordable and accessible food options during their busy schedules.|
