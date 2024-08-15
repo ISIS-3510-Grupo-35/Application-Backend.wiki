@@ -3,7 +3,7 @@
 # Los Andes Parking App Analysis
 
 **Introduction and Context**
-The purpose of these questions is to gather basic information about the interviewee and their experience with parking at Universidad de los Andes.
+The purpose of these questions is to gather basic information about the interviewee and their experience with parking at Universidad de los Andes. My name is Felipe Nuñez, I am a student of the Computer Science major, now in my 9th semester. The purpose of this interview is to obtain an opinion from you in the matter of the parking situation in Los Andes University. To start could you please answer the following questions? And may I record your responses?
 
 - What is your name?
 - Are you a student, faculty member, or staff at Universidad de los Andes?
