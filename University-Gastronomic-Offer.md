@@ -42,10 +42,10 @@ Dislikes: He feels that most places “dont cater to his caloric necessities”.
 **Insights found**
 
 **1. Nutritional Needs and Preferences:**
-Adrian places a high priority on meals that provide a good balance of macronutrients, especially protein. He prefers dishes where at least half of the plate is protein, and he feels that many dining options around the university do not meet this requirement. This highlights an opportunity for the app to feature or highlight places that offer meals with high protein content or customizable options to meet specific dietary goals.
+Adrian places a high priority on meals that provide a good balance of macronutrients, especially protein. He prefers dishes where at least half of the plate is protein, and he feels that many dining options around the university do not meet this requirement. This highlights an opportunity for new or current establishments to offer meals with high protein content or customizable options to meet specific dietary goals.
 
 **2. Reliance on Word-of-Mouth for Discovering New Places:**
-Adrian typically learns about new dining options through friends rather than actively seeking them out. His primary method of discovering new restaurants is through personal recommendations. This suggests that integrating social features into the app, such as peer recommendations or trending spots among friends, could be effective in helping users discover new places to eat.
+Adrian typically learns about new dining options through friends rather than actively seeking them out. His primary method of discovering new restaurants is through personal recommendations. This suggests that social skills and voice to voice is the current most effective way to make recommendations or tell friends about trending spots or new places to eat around campus.
 
 **3. Economic Considerations and Importance of Daily Specials:**
 Price is an important factor for Adrian when choosing where to eat. He values daily specials as they often offer a more economical option compared to regular meals. More people could benefit from knowing daily specials or discounts, helping budget-conscious users find affordable dining options.
