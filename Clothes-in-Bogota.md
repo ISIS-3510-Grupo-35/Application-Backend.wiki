@@ -18,4 +18,4 @@ The purpose of these questions is to explore whether the interviewee is interest
 • Do you believe that reusing clothes could significantly reduce environmental pollution in Bogotá? Why or why not?  
 • Would you be more likely to donate clothes if there were more convenient drop-off points or collection services?  
 **Closing**  
-Express gratitude to the interviewee for their time and contributions. Ask if they have any additional thoughts or suggestions regarding the parking situation at Los Andes.
+Express gratitude to the interviewee for their time and contributions. Ask if they have any additional thoughts or suggestions regarding the disposal of clothes in Bogota.
