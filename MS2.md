@@ -1,8 +1,8 @@
 # Selected problems
-1. Los Andes Parking App
-2. Clothes in Bogota
-3. Recycling points in Bogota
-4. University gastronomic offer
+[1. Los Andes Parking App](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS2/LosAndesParkingApp)
+[2. Clothes in Bogota](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS2/ClothesInBogota)
+[3. Recycling points in Bogota](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS2/RecyclingPointsInBogota)
+[4. University gastronomic offer](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS2/UniversityGastronomicOffer)
 # Interviews structure
 ### Los Andes Parking App
 # Los Andes Parking App Analysis
