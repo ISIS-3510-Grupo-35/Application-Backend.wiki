@@ -1,4 +1,4 @@
-#Clothes in Bogota  
+# Clothes in Bogota  
 ### Interview Structure  
 **Introduction and context**  
 The purpose of these questions is to gather some basic information about the interviewee.  
