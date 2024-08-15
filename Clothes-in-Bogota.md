@@ -1,4 +1,5 @@
-### Clothes in Bogota  
+#Clothes in Bogota  
+### Interview Structure  
 **Introduction and context**  
 The purpose of these questions is to gather some basic information about the interviewee.  
 • What is your name? How old are you? What do you do?  
@@ -18,4 +19,8 @@ The purpose of these questions is to explore whether the interviewee is interest
 • Do you believe that reusing clothes could significantly reduce environmental pollution in Bogotá? Why or why not?  
 • Would you be more likely to donate clothes if there were more convenient drop-off points or collection services?  
 **Closing**  
-Express gratitude to the interviewee for their time and contributions. Ask if they have any additional thoughts or suggestions regarding the disposal of clothes in Bogota.
+Express gratitude to the interviewee for their time and contributions. Ask if they have any additional thoughts or suggestions regarding the disposal of clothes in Bogota.  
+### Summary
+[Audio] ()  
+### Full Interview  
+[Audio] (https://drive.google.com/file/d/1xfzvT-2EnMONrHOf5a1v-AzAX-7fvI6X/view?usp=sharing)
