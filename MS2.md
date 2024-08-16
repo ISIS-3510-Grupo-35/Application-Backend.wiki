@@ -9,7 +9,8 @@ These were the problems selected by each team member. Each of us created an inte
 ***
 
 # Journey maps
-1. JM1
+1. Recycling points in Bogotá
+![image](https://github.com/user-attachments/assets/9455777b-0e0a-4a77-8521-ab718f1b9e4e)
 2. JM2
 
 ***
