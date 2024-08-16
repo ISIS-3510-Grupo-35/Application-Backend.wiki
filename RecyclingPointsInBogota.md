@@ -3,6 +3,7 @@
 The structure of the interview was mostly based on predefined questions related to a context. Some questions were directly tailored to the responses given. Additionally, two questions were asked without any specific context, focusing on possible features an application might have to address the problem.
 
 ## 1. Context: Image Analysis
+![image](https://github.com/user-attachments/assets/ed236a06-75e9-4005-adb8-bfed7270d729)
 
 **Purpose:** To understand the interviewee's perception of waste problems in the city.
 
