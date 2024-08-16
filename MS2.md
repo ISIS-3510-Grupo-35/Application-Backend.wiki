@@ -1,4 +1,6 @@
 # Selected problems
+This were the problems selected by each member of the team. We each created an interview template to ask questions to a potential user of an app expiriencing one of the problems listed below. In each link, you will be able to find the interview template with the personas answers to it, as well as the 4 insights found after the interview and the 4 scenarios following the "What", "How", "Why" methodology.
+
 1. [Los Andes Parking App](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Los-Andes-Parking-App)
 2. [Clothes in Bogota](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Clothes-in-Bogota)
 3. [Recycling points in Bogota](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/RecyclingPointsInBogota)
