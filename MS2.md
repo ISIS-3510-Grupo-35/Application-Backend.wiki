@@ -15,7 +15,8 @@ These were the problems selected by each team member. Each of us created an inte
 ***
 
 # Brainstorming session
-The brainstorming session was conducted using a Miro whiteboard, where we added sticky notes displaying the four problems selected by the team. Each member anonymously placed a sticky note under the problem they had an idea for, suggesting a cool feature for the app. After the brainstorming session, we reviewed all the ideas for the problems considered and held a meeting to assess them. In this meeting, we took into account the course requirements and the problems we could solve by developing a native app. The board can be seen in the following [link](https://miro.com/welcomeonboard/OEduTWtXa3J1RktUbkdxZ2xZd1BrQzlUeWo5WFpieEZUV3gzS2hlWTJDYmRyaFNwYU96TU90V3ZqM29zalBmbHwzNDU4NzY0NTk3MjUxMDMwNDIwfDI=?share_link_id=303926483336) if the image below doesn't load. 
+The brainstorming session was conducted using a Miro whiteboard, where we added sticky notes displaying the four problems selected by the team. Each member anonymously placed a sticky note under the problem they had an idea for, suggesting a cool feature for the app. After the brainstorming session, we reviewed all the ideas for the problems considered and held a meeting to assess them. In this meeting, we took into account the course requirements and the problems we could solve by developing a native app. The board can be seen in the following [link](https://miro.com/welcomeonboard/OEduTWtXa3J1RktUbkdxZ2xZd1BrQzlUeWo5WFpieEZUV3gzS2hlWTJDYmRyaFNwYU96TU90V3ZqM29zalBmbHwzNDU4NzY0NTk3MjUxMDMwNDIwfDI=?share_link_id=303926483336) if the image below doesn't load.
+
 ![Brainstorming](https://github.com/user-attachments/assets/b84260cd-277c-45f7-80e3-12ab347ca46b)
 
 # Prototype
