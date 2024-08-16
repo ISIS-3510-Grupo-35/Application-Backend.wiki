@@ -70,6 +70,7 @@ The structure of the interview was mostly based on predefined questions related 
 
 ### Context: Image Analysis
 
+Interviewer: Juan Manuel Pérez S
 Interviewee: Camila Robayo Herrera
 
 - **Question:** What is happening in the image?  
@@ -122,3 +123,14 @@ Interviewee: Camila Robayo Herrera
 
 - **Question:** What do you think of crafting items by reusing waste?  
   **Response:** I am not the type of person who likes to reuse waste to craft DIY items.
+
+### Audio Summary
+
+### Situations
+| **Situation**| **What**|**Where**| **Who**| **How**|                      
+|---|---|---|---|---|
+| **1. Improper Waste Disposal in the Streets** | Accumulated waste is piling up in the streets.                                                | Various neighborhoods across the city.         | Residents of the city.                            | Garbage bags are not closed properly, leading to a mess. Citizens add to the pile, following the disorder. |
+| **2. Uncertainty in Waste Classification**    | A person is unsure about how to classify a waste item at home.                                 | At home, near the waste disposal area.         | The individual managing household waste.          | They ask a family member or search the internet using keywords or the product name to classify the waste. |
+| **3. Difficulty Finding Correct Information** | The person is uncertain whether the online information about waste classification is correct.  | At home, using a smartphone or computer.       | The individual who wants to ensure proper waste classification. | They use common sense to place the garbage where they think it belongs, relying on previous knowledge and patterns. |
+| **4. Disposal of Large or Uncommon Items**    | The individual needs to dispose of large or uncommon items like a mattress or a microwave.     | At home, when clearing out unwanted items.     | The person responsible for household waste management. | They take the mattress to a foundation or use designated spaces in shopping malls for electronic waste.     |
+
