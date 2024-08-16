@@ -89,11 +89,11 @@ https://drive.google.com/drive/folders/1VN84bdNxZj6TZhcjNG_FbBSJ2CcEho_d?usp=sha
 
 ## Insights Found:
 
-**1. Importance of reliability: ** Daniela believes that any solution to this problem must be very reliable. She doesn't want to be promised a parking spot and be left of her own. Also, if she is checking the availability of spots in one parking spot she wants to have real time data that is updated to the minute. This highlights an importance of reliability and consistency of data in the application if to be created.
+**1. Importance of reliability:** Daniela believes that any solution to this problem must be very reliable. She doesn't want to be promised a parking spot and be left of her own. Also, if she is checking the availability of spots in one parking spot she wants to have real time data that is updated to the minute. This highlights an importance of reliability and consistency of data in the application if to be created.
 
-**2. Prices are already high: ** Daniela thinks the prices for the parking spots by themselves are already very expensive and mentions this even is a case of why she rather takes wheels or wagon as her most vastly used methods of transportation. If the app was to be created the way to charge for the service would have to be well thought since the monetization would like be oriented to extra charges of something which seems to be already expensive enough.
+**2. Prices are already high:** Daniela thinks the prices for the parking spots by themselves are already very expensive and mentions this even is a case of why she rather takes wheels or wagon as her most vastly used methods of transportation. If the app was to be created the way to charge for the service would have to be well thought since the monetization would like be oriented to extra charges of something which seems to be already expensive enough.
 
-**3.  Accessibility and Speed: ** Along with the time to find a spot to park Daniela also believes the lines to pay are very long. Giving speed and accessibility to park with mechanisms as automatic payment would be welcomed as they would reduce the time spent on the activity of parking.
+**3. Accessibility and Speed:** Along with the time to find a spot to park Daniela also believes the lines to pay are very long. Giving speed and accessibility to park with mechanisms as automatic payment would be welcomed as they would reduce the time spent on the activity of parking.
 
 **4. Market Size:** Some people like Daniela might have already been persuaded to look at different solutions to the problem that relinquish her from the issue of even parking like Wagon or Wheels. Many people might have been persuaded by these solutions and might not be willing to bring car to the university due to their previous experiences on this crisis. There would need to be some ways to persuade these people to use the app and be welcomed to park without issues.
 
