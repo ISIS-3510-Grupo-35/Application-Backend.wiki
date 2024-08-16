@@ -82,3 +82,7 @@ Yes, I just get to question myself of the reliability, since security and privac
 Express gratitude to the interviewee for their time and contributions. Ask if they have any additional thoughts or suggestions regarding the parking situation at Los Andes.
 
 Not really, i think i already answered. But to sum up, have a very efficient system to guarantee the client the spot. Second, to have the options of all around the area, not surrounding only city U but like tadeo and all. To have like the entire options.Thanks for inviting me.
+
+Link to Interview:
+
+https://drive.google.com/drive/folders/1VN84bdNxZj6TZhcjNG_FbBSJ2CcEho_d?usp=sharing
