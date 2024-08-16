@@ -25,5 +25,5 @@ Express gratitude to the interviewee for their time and contributions. Ask if th
 [Audio](https://drive.google.com/file/d/1xfzvT-2EnMONrHOf5a1v-AzAX-7fvI6X/view?usp=sharing)  
 # What? How? Why? Who?  
 | Situation | What? | How? | Why? | Who? |
-------------------------------------------
-| 1.  |  |  |  |  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1. |  |  |  |  |
