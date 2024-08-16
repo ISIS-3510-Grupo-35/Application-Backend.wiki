@@ -100,9 +100,11 @@ https://drive.google.com/drive/folders/1VN84bdNxZj6TZhcjNG_FbBSJ2CcEho_d?usp=sha
 
 # Situations following the "What", "How", "Why" methodology
 
-|Situation|What|How|Why|Who|
-|-|-|-|-|-|
-|1.|||||
-|2.|||||
-|3.|||||
-|4.|||||
+# Long lines in the parking spot:
+
+| Aspect | Description |
+|--------|-------------|
+| What   | A long queue of vehicles snakes through the university's main parking lot. Cars of various makes and models inch forward slowly, their drivers visibly frustrated. Some vehicles are pulled over to the side, hazard lights blinking, as their occupants scan for any opening spots. The air is thick with exhaust fumes, and the sound of idling engines fills the area. Parking attendants in high-visibility vests gesture frantically, trying to direct traffic and maintain order. |
+| How    | Drivers exhibit a range of emotions, from resigned boredom to barely contained anger. Some drum their fingers on steering wheels, while others crane their necks, desperately seeking any sign of a departing car. A few students have exited their vehicles, pacing nervously beside them or conferring with friends in nearby cars. The overall atmosphere is tense and chaotic, with occasional honks punctuating the low rumble of engines. |
+| Why    | This scenario likely stems from a perfect storm of factors: an oversubscribed student population, limited parking infrastructure, and the allure of conveniently located spots. The university may have expanded its enrollment without a corresponding increase in parking facilities. Additionally, many students and staff prefer to drive, either due to inadequate public transportation options or the desire for personal convenience. The most sought-after spots, closest to key buildings or sheltered from the elements, create bottlenecks as drivers compete for these premium locations. |
+| Who    | The individuals caught in this parking predicament represent a cross-section of the university community. They include sleep-deprived undergraduates rushing to make morning lectures, graduate students juggling research and teaching responsibilities, faculty members carrying stacks of papers to grade, and administrative staff trying to start their workday. Some may be commuters traveling long distances, while others are on-campus residents who use their cars for off-campus jobs or errands. The common thread is their reliance on personal vehicles and their willingness to endure the daily struggle for parking in exchange for the perceived benefits of having a car on campus. |
