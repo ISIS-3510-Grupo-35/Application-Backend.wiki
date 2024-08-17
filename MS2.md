@@ -27,5 +27,5 @@ The brainstorming session was conducted using a Miro whiteboard, where we added 
 
 # Prototype
 We finally decided to work on the following app and the prototype looks like this:
-VideoLink
+[Prototype](https://drive.google.com/file/d/1UZ7CjsDKHGKhUzpZBZ5ksEOOQgCSw9rT/view?usp=sharing)
 
