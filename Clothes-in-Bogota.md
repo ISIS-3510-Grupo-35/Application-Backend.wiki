@@ -20,7 +20,7 @@ The purpose of these questions is to explore whether the interviewee is interest
 **Closing**  
 Express gratitude to the interviewee for their time and contributions. Ask if they have any additional thoughts or suggestions regarding the disposal of clothes in Bogota.  
 # Summary
-[Audio]()  
+[Audio](https://drive.google.com/file/d/1q575fvyOEl18ECjRDpptMkN1dqvSLT1O/view?usp=sharing)  
 # Full Interview  
 [Audio](https://drive.google.com/file/d/1xfzvT-2EnMONrHOf5a1v-AzAX-7fvI6X/view?usp=sharing)  
 # What? How? Why? Who?  
