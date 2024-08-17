@@ -10,8 +10,13 @@ These were the problems selected by each team member. Each of us created an inte
 
 # Journey maps
 1. Recycling points in Bogotá
+
 ![image](https://github.com/user-attachments/assets/9455777b-0e0a-4a77-8521-ab718f1b9e4e)
-2. JM2
+
+
+2. Los Andes Parking App
+
+![WhatsApp Image 2024-08-16 at 20 25 55_04243bfb](https://github.com/user-attachments/assets/ef70d817-3eaf-48bc-ad28-affc448a33d0)
 
 ***
 
