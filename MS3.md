@@ -1,5 +1,7 @@
 # Brainstorming
-As part of a first brainstorming session, we decided to take a template of a user 
+As part of a first brainstorming session, we decided to start thinking of possible users who may expirience the problem we want to solve during this course. As a reminder, we decided to focus on the parking lot problem around campus and how it may be difficult to find a good parking spot depending on the time of the day. In order to think of different users, we each thought of separte points of view that people could be expiriencing from the problem, and created 4 users: a student with an irregular schedule, a university employee, a parking lot owner and an irregular visitor going to university.
+
+
 ![WhatsApp Image 2024-08-21 at 15 19 30_197b64e3](https://github.com/user-attachments/assets/e7f79760-2a04-400c-a941-301276d3e736)
 
 
