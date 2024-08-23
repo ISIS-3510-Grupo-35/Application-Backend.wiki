@@ -20,7 +20,7 @@ As part of our initial brainstorming session, we began identifying potential use
 ## Empathy map for a university student
 ![Persona Empathy Map](https://github.com/user-attachments/assets/189f0f91-dbb5-48de-abf5-2685d3377301)
 ## Empathy map for a irregular university visitor
-
+![image](https://github.com/user-attachments/assets/208bba74-e16a-4b75-8a3e-25e3662411ba)
 
 ***
 
