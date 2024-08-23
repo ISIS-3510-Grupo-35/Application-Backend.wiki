@@ -43,21 +43,13 @@ By: Felipe Nunez
 
 # Solution 
 
-ParkEase is an innovative mobile application designed to address the multifaceted challenges associated with parking in high-traffic areas. This solution tackles the pervasive issue of parking uncertainty by implementing a reservation system that allows users to secure a parking spot up to 15 minutes prior to their arrival. By doing so, it eliminates the frustration and inefficiency of circling blocks in search of an available space, thereby reducing stress and saving valuable time for users.
+ParkEase is a new mobile app that aims to solve common parking problems in busy areas. The app lets users book a parking spot up to 15 minutes before they arrive. This helps avoid the hassle of driving around looking for a space, which saves time and reduces stress.
+The app shows users how many parking spots are available in real-time. This feature helps drivers know what to expect before they get to their destination. It can also help reduce traffic caused by cars circling around looking for parking.
 
+ParkEase includes a review system where users can share their thoughts on different parking lots. This helps other drivers choose good parking spots based on what others have experienced. Users can learn about things like safety and cleanliness before they park.
+The app makes paying for parking easier by using its own digital currency. This means users don't have to deal with cash or cards when they park. It saves time by avoiding lines at payment machines.
 
-The application further enhances the parking experience by providing real-time updates on parking availability. This feature solves the problem of information asymmetry that often plagues drivers. Users can access live data on occupied and available spots, enabling them to make informed decisions before reaching their destination. This not only improves individual efficiency but also contributes to reducing overall traffic congestion caused by cars searching for parking.
-
-
-To address the challenge of assessing parking quality, ParkEase incorporates a user review system. This community-driven feature allows parkers to share their experiences, creating a collective knowledge base that helps others make informed choices. By leveraging the power of user-generated content, the app provides valuable insights into factors such as safety, cleanliness, and ease of access, which are often difficult to ascertain without firsthand experience.
-
-
-ParkEase also tackles the time-consuming nature of traditional parking payment methods. By introducing a dedicated digital currency within the app, it streamlines the payment process, eliminating the need for physical cash or card transactions. This feature significantly reduces the time spent on payment, solving the problem of long queues and cumbersome payment machines often encountered in parking facilities.
-
-
-Lastly, the application addresses the issue of cost uncertainty in parking. Users can check prices before arrival, allowing for better financial planning and avoiding unexpected expenses. This transparency not only helps users budget appropriately but also fosters trust between parking providers and their customers.
-
-
-In essence, ParkEase offers a comprehensive solution to the myriad problems associated with urban parking. By combining reservation capabilities, real-time information, user reviews, and efficient payment options within a single platform, it transforms the parking experience from a potential source of stress into a smooth, predictable process. This holistic approach not only benefits individual users but also contributes to broader urban mobility improvements by reducing traffic, enhancing resource utilization, and promoting a more efficient use of public space. 
+Users can also check parking prices on the app before they arrive. This helps them plan their expenses and avoid surprise costs. It also helps build trust between parking lot owners and the people who use them.
+Overall, ParkEase tries to make parking easier by combining several useful features in one app. It offers reservations, real-time information, user reviews, and easy payments. This approach not only helps individual drivers but could also improve traffic flow in cities by making parking more efficient.
 
 By: Felipe Nunez
