@@ -30,8 +30,11 @@ Through this convergence process, we were able to identify which ideas were most
 ***
 
 # Personas
-3 personas in all of the solution
+## Persona with an irregular schedule
+![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)
+## Persona with a regular schedule
 
+## Persona for business owners
 
 ***
 
