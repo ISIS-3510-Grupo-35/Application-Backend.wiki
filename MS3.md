@@ -34,6 +34,8 @@ Through this convergence process, we were able to identify which ideas were most
 ![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)
 ## Persona with a regular schedule
 ![persona_2 drawio (1)](https://github.com/user-attachments/assets/6784c6d6-cb8e-4a55-8818-2db77849efb6)
+
+By: Felipe Nunez
 ## Persona for business owners
 
 ***
@@ -58,3 +60,4 @@ Lastly, the application addresses the issue of cost uncertainty in parking. User
 
 In essence, ParkEase offers a comprehensive solution to the myriad problems associated with urban parking. By combining reservation capabilities, real-time information, user reviews, and efficient payment options within a single platform, it transforms the parking experience from a potential source of stress into a smooth, predictable process. This holistic approach not only benefits individual users but also contributes to broader urban mobility improvements by reducing traffic, enhancing resource utilization, and promoting a more efficient use of public space. 
 
+By: Felipe Nunez
