@@ -33,7 +33,7 @@ Through this convergence process, we were able to identify which ideas were most
 ## Persona with an irregular schedule
 ![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)
 ## Persona with a regular schedule
-
+![persona_2 drawio (1)](https://github.com/user-attachments/assets/6784c6d6-cb8e-4a55-8818-2db77849efb6)
 ## Persona for business owners
 
 ***
