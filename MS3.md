@@ -20,8 +20,10 @@ Through this convergence process, we were able to identify which ideas were most
 # Empathy maps
 ## Empathy map for a parking lot owner
 ![Untitled_2024-08-22_21-59-40](https://github.com/user-attachments/assets/c3d4071d-3a97-44ab-a575-bda7b7e53f74)
+Made by: Ingrith Barbosa
 ## Empathy map for a university employee
 ![Untitled_2024-08-22_22-00-49](https://github.com/user-attachments/assets/10c6e2a2-ac11-4578-aef9-1c0463b87e25)
+Made by: Ingrith Barbosa
 ## Empathy map for a university student
 ![Persona Empathy Map](https://github.com/user-attachments/assets/189f0f91-dbb5-48de-abf5-2685d3377301)
 ## Empathy map for a irregular university visitor
@@ -37,7 +39,8 @@ Through this convergence process, we were able to identify which ideas were most
 
 By: Felipe Nunez
 ## Persona for business owners
-
+![Persona](https://github.com/user-attachments/assets/57263fe0-9948-41e3-97fd-523bb3547f10)
+Made by: Ingrith Barbosa
 ***
 
 
