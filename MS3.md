@@ -2,9 +2,11 @@
 As part of our initial brainstorming session, we began identifying potential users who might experience the problem we aim to solve during this course. As a reminder, we chose to focus on the parking lot issue around campus and how finding a good parking spot can be challenging depending on the time of day. To explore different users, each of us considered various perspectives people might have regarding the problem, and we created four user profiles: a student with an irregular schedule, a university employee, a parking lot owner, and an occasional visitor to the university. During the brainstorming process, we used sticky notes, and each person wrote down ideas about what a user might say, do, see, hear, think, or feel in this situation—all while standing to promote better blood circulation to the brain (as suggested in class). The sticky notes were then placed on a board, and we discussed additional ideas and potential solutions to the problem.
 
 
-![WhatsApp Image 2024-08-21 at 15 19 30_197b64e3](https://github.com/user-attachments/assets/e7f79760-2a04-400c-a941-301276d3e736)
+![WhatsApp Image 2024-08-21 at 15 19 30_197b64e3](https://github.com/user-attachments/assets/e7f79760-2a04-400c-a941-301276d3e736)  
+Made by: Tomas Angel
 
-
+During the brainstorming session, different solution alternatives emerged, which we categorized into the four convergence categories. These alternatives have some different characteristics, but the core of the solution is the same for all: an application that allows parking space reservations. The alternative that users would like the most (the most likely to delight) is the one that allows them to reserve without having to pay in advance and not receive a penalty if they don’t show up for the reservation. The riskiest alternative (the long shot) is one that uses artificial intelligence to predict which parking lots will fill up the fastest, so it can offer the user one that will be available when they arrive at the location. The rational alternative is to offer a solid and reliable platform that allows for advance reservations and integrated payments, showing real-time space availability and guaranteeing a spot for drivers before they arrive. Finally, the alternative that the team likes the most (the darling) is one that uses sensors to determine available parking spaces and allows payments through the app using a QR code.  
+Made by: Ingrith Barbosa
 ***
 
 # Decision process  
@@ -12,8 +14,8 @@ To choose the idea, we began with a brainstorming session in MicroSpirnt 2 based
 After the divergence strategy, we conducted a poll to select the problem that was of most interest to the group. 
 
 After choosing the problem and generating a wide range of ideas and features for solving the problems identified in our interviews, we employed a convergence strategy to refine and focus our options. This involved a more structured and thoughtful brainstorming session in MicroSprint 3 with discussion where we created an intial empathy map with the user we could identify to better understand the needs and preferences. During this phase, we critically evaluated each idea, discussing its feasibility, relevance, and potential impact on different user groups.
-Through this convergence process, we were able to identify which ideas were most alignedin the group. Some ideas were liked by the group and considered valuable, while others were discarded because they were either not feasible or did not meet the needs of our target users. Additionally, we refined some ideas to ensure they addressed the needs of different users effectively. This methodical approach allowed us to converge on a single idea that best addressed the problem and had the most potential for success in our project
-
+Through this convergence process, we were able to identify which ideas were most alignedin the group. Some ideas were liked by the group and considered valuable, while others were discarded because they were either not feasible or did not meet the needs of our target users. Additionally, we refined some ideas to ensure they addressed the needs of different users effectively. This methodical approach allowed us to converge on a single idea that best addressed the problem and had the most potential for success in our project.  
+Made by: Juan Manuel Pérez
 
 ***
 
@@ -25,18 +27,19 @@ Made by: Ingrith Barbosa
 ![Untitled_2024-08-22_22-00-49](https://github.com/user-attachments/assets/10c6e2a2-ac11-4578-aef9-1c0463b87e25)
 Made by: Ingrith Barbosa
 ## Empathy map for a university student
-![Persona Empathy Map](https://github.com/user-attachments/assets/189f0f91-dbb5-48de-abf5-2685d3377301)
+![Persona Empathy Map](https://github.com/user-attachments/assets/189f0f91-dbb5-48de-abf5-2685d3377301)  
+Made by: Tomas Angel
 ## Empathy map for a irregular university visitor
-![image](https://github.com/user-attachments/assets/208bba74-e16a-4b75-8a3e-25e3662411ba)
-
+![image](https://github.com/user-attachments/assets/208bba74-e16a-4b75-8a3e-25e3662411ba)  
+Made by: Juan Manuel Pérez
 ***
 
 # Personas
 ## Persona with an irregular schedule
-![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)
+![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)  
+Made by: Tomas Angel
 ## Persona with a regular schedule
-![persona_2 drawio (1)](https://github.com/user-attachments/assets/6784c6d6-cb8e-4a55-8818-2db77849efb6)
-
+![persona_2 drawio (1)](https://github.com/user-attachments/assets/6784c6d6-cb8e-4a55-8818-2db77849efb6)  
 By: Felipe Nunez
 ## Persona for business owners
 ![Persona](https://github.com/user-attachments/assets/57263fe0-9948-41e3-97fd-523bb3547f10)
