@@ -7,16 +7,16 @@
 ***
 
 # Business questions
-1. Type 1:
-2. Type 2: At what time does the parking lot fill all of its availble spots?
-3. Type 2: How long do people normally stay at university?
-4. Type 2:
-5. Type 2:
-6. Type 3:
-7. Type 3:
-8. Type 3:
-9. Type 4: What days are most of the people going to university with a car? (This could help the university to distrubute in a better way the classes through out the week and different programs in order for university not to get too busy.)
-10. Type 5:
+1. _Type 1:_
+2. _Type 2:_ At what time does the parking lot fill all of its availble spots?
+3. _Type 2:_ How long do people normally stay at university?
+4. _Type 2:_
+5. _Type 2:_
+6. _Type 3:_
+7. _Type 3:_
+8. _Type 3:_
+9. _Type 4_: What days are most of the people going to university with a car? (This could help the university to distrubute in a better way the classes through out the week and different programs in order for university not to get too busy.)
+10. _Type 5_:
 
 ***
 
