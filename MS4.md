@@ -19,14 +19,18 @@ Alongside our solution, we would like to give students the option of booking a p
 ***
 
 # Business questions
-1. _Type 1:_ What percentage of users experience crashes or performance issues when attempting to reserve a parking space during peak hours?
+1. _Type 1:_ What percentage of users experience failures when trying to reserve a parking spot during the day?  
+This is a Type 1 question as it is directly related to crashes, bugs, performance, and stability issues of the application.  
 2. _Type 2:_ At what time does the parking lot fill all of its availble spots?
 3. _Type 2:_ How long do people normally stay at university?
-4. _Type 2:_ Which parking lots have the highest ratings around a given location?
-5. _Type 2:_ In which parking lots around a location is it not necessary to leave keys?
+4. _Type 2:_ Which parking spots have a rating higher than 4.5 around a given location?  
+This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine.  
+5. _Type 2:_ In which parking lots around the user's location is it necessary to leave keys?  
+This is a Type 2 question as it is of interest to users and should be answered by querying the analytics engine to identify parking spots that meet the given condition.  
 6. _Type 3:_
 7. _Type 3:_ 
-8. _Type 3:_ What percentage of daily reservations are paid using the QR code?
+8. _Type 3:_ What percentage of daily reservations are paid using the QR code?  
+This is a Type 3 question as it is of interest to the development team, helping them determine if this feature of the app is useful or needs modifications. To answer this, the analytics engine needs to find the requested percentage.  
 9. _Type 4_: What days are most of the people going to university with a car? (This could help the university to distrubute in a better way the classes through out the week and different programs in order for university not to get too busy.)
 10. _Type 5_:
 
