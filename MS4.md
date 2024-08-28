@@ -19,14 +19,14 @@ Alongside our solution, we would like to give students the option of booking a p
 ***
 
 # Business questions
-1. _Type 1:_
+1. _Type 1:_ What percentage of users experience crashes or performance issues when attempting to reserve a parking space during peak hours?
 2. _Type 2:_ At what time does the parking lot fill all of its availble spots?
 3. _Type 2:_ How long do people normally stay at university?
-4. _Type 2:_
-5. _Type 2:_
+4. _Type 2:_ Which parking lots have the highest ratings around a given location?
+5. _Type 2:_ In which parking lots around a location is it not necessary to leave keys?
 6. _Type 3:_
-7. _Type 3:_
-8. _Type 3:_
+7. _Type 3:_ 
+8. _Type 3:_ What percentage of daily reservations are paid using the QR code?
 9. _Type 4_: What days are most of the people going to university with a car? (This could help the university to distrubute in a better way the classes through out the week and different programs in order for university not to get too busy.)
 10. _Type 5_:
 
