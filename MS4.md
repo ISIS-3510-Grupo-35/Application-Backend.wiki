@@ -43,8 +43,8 @@ As part of our solution, parking spots that were reversed but the person didn't 
 This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine.  
 5. _Type 2:_ In which parking lots around the user's location is it necessary to leave keys?  
 This is a Type 2 question as it is of interest to users and should be answered by querying the analytics engine to identify parking spots that meet the given condition.  
-6. _Type 3:_
-7. _Type 3:_ 
+6. _Type 3:_ At what distance from the nearest parking spot the user check the app's live tracker for available parking spaces?. This information is useful because it can add another functionality of notifications when users are on their way and need to park so they can decide the paths to take.
+7. _Type 3:_ What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
 8. _Type 3:_ What percentage of daily reservations are paid using the QR code?  
 This is a Type 3 question as it is of interest to the development team, helping them determine if this feature of the app is useful or needs modifications. To answer this, the analytics engine needs to find the requested percentage.  
 9. _Type 4_: What days are most of the people going to university with a car? 
