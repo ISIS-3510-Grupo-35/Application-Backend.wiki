@@ -10,7 +10,8 @@ Author: Tomas Angel
 ***
 
 # Analytics persona
-
+![Móviles-12](https://github.com/user-attachments/assets/16790ad4-c496-42bc-8d47-4fb24d1e7034)
+Author: Tomas Angel
 
 ***
 
