@@ -52,7 +52,14 @@ This is a Type 2 question as it is of interest to users and should be answered b
 This is a Type 3 question as it is of interest to the development team, helping them determine if this feature of the app is useful or needs modifications. To answer this, the analytics engine needs to find the requested percentage.  
 9. _Type 4_: What days are most of the people going to university with a car? 
 The idea of this question is to gather as much information of the days in which most people (teachers, faculty members, students, others) go to campus. This could help distribute classes more evenly throughout the week and avoid a very high volume of people at university some days more than others. Author: Tomas Angel
-10. _Type 5_:
+10. _Type 5_: 
+Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
+
+This question combines aspects of:
+
+Type 1 (App's telemetry): Analyzing booking patterns and peak usage times to understand which parking lots are most in demand.
+Type 3 (Features analysis): Deciding whether to implement dynamic pricing or incentives in the app to distribute parking demand more evenly.
+Type 4 (Benefits from data): Monetizing data by potentially offering premium booking options or collaborations with parking lot operators based on peak demand insights.
 
 ***
 # VD Map
