@@ -57,9 +57,10 @@ Which parking lots around campus are most frequently booked during peak hours (e
 
 This question combines aspects of:
 
-Type 1 (App's telemetry): Analyzing booking patterns and peak usage times to understand which parking lots are most in demand.
-Type 3 (Features analysis): Deciding whether to implement dynamic pricing or incentives in the app to distribute parking demand more evenly.
-Type 4 (Benefits from data): Monetizing data by potentially offering premium booking options or collaborations with parking lot operators based on peak demand insights.
+- Type 1 (App's telemetry): Analyzing booking patterns and peak usage times to understand which parking lots are most in demand.
+- Type 3 (Features analysis): Deciding whether to implement dynamic pricing or incentives in the app to distribute parking demand more evenly.
+- Type 4 (Benefits from data): Monetizing data by potentially offering premium booking options or collaborations with parking lot operators based on peak demand insights.
 
+Author: Felipe Nunez
 ***
 # VD Map
