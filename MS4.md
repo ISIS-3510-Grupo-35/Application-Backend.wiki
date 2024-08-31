@@ -31,8 +31,9 @@ Author: Tomas Angel
 ***
 
 # Context Canvas
+![image](https://github.com/user-attachments/assets/d86da113-9fab-4f0e-b2a8-426174b16ca9)
 
-
+Author: Juan Manuel Pérez
 ***
 
 # Business questions
