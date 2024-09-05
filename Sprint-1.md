@@ -27,6 +27,9 @@ _Author: Tomas Angel_
 ***
 
 # Personas
+## User personas
+
+## Analytics persona
 
 ***
 
