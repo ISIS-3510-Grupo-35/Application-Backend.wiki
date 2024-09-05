@@ -33,6 +33,7 @@ _Author: Tomas Angel_
 ***
 
 # Context canvas
+![image](https://github.com/user-attachments/assets/d86da113-9fab-4f0e-b2a8-426174b16ca9)
 
 ***
 
