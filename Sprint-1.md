@@ -49,6 +49,24 @@ _Author: Tomas Angel_
 ***
 
 # Business questions
+1. _Type 1:_ What percentage of users experience failures when trying to reserve a parking spot during the day?  
+This is a Type 1 question as it is directly related to crashes, bugs, performance, and stability issues of the application.  
+2. _Type 2:_ At what time does the parking lot fill all of its availble spots?
+This question aims to gather information in order for the app to make recomendations of other parking lots for users parking later than this hour. There could also be a notification informing people at what time are most of the parking spaces being filled depending on the day of the week. Author: Tomas Angel 
+3. _Type 2:_ How many people are benefiting from last minute free slots at parking lots during normal business hours?
+As part of our solution, parking spots that were reversed but the person didn't show up within the first 15 minutes of the established time of the reserve will be free for anyone to grab. With this question, we would like to know how many people use the notification system informing theres a free parking spot in normal business hours from 8AM until 5PM. Is it a feature people are using to make a reservation? Or do they just keep looking around in case they don't find any available slots? Author: Tomas Angel
+4. _Type 2:_ Which parking spots have a rating higher than 4.5 around a given location?  
+This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine.  
+5. _Type 2:_ In which parking lots around the user's location is it necessary to leave keys?  
+This is a Type 2 question as it is of interest to users and should be answered by querying the analytics engine to identify parking spots that meet the given condition.  
+6. _Type 3:_ At what distance from the nearest parking spot the user check the app's live tracker for available parking spaces?. This information is useful because it can add another functionality of notifications when users are on their way and need to park so they can decide the paths to take.
+7. _Type 3:_ What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
+8. _Type 3:_ What percentage of daily reservations are paid using the QR code?  
+This is a Type 3 question as it is of interest to the development team, helping them determine if this feature of the app is useful or needs modifications. To answer this, the analytics engine needs to find the requested percentage.  
+9. _Type 4_: What days are most of the people going to university with a car? 
+The idea of this question is to gather as much information of the days in which most people (teachers, faculty members, students, others) go to campus. This could help distribute classes more evenly throughout the week and avoid a very high volume of people at university some days more than others. Author: Tomas Angel
+10. _Type 5_: 
+Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
 
 ***
 
