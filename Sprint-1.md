@@ -43,34 +43,34 @@ _Author: Juan Manuel Perez_
 ## User personas
 ### Persona with an irregular schedule
 ![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)  
-Made by: Tomas Angel
+_Made by: Tomas Angel_
 ### Persona with a regular schedule
 ![persona_2 drawio (1)](https://github.com/user-attachments/assets/6784c6d6-cb8e-4a55-8818-2db77849efb6)  
-By: Felipe Nunez
+_Made by: Felipe Nunez_
 ### Persona for business owners
 ![Persona](https://github.com/user-attachments/assets/57263fe0-9948-41e3-97fd-523bb3547f10)
-Made by: Ingrith Barbosa
+_Made by: Ingrith Barbosa_
 
 ## Analytics persona
 ### Analytics persona
 ![Móviles-12](https://github.com/user-attachments/assets/16790ad4-c496-42bc-8d47-4fb24d1e7034)
-Author: Tomas Angel
+_Author: Tomas Angel_
 
 ***
 
 # Empathy maps
 ## Empathy map for a parking lot owner
 ![Untitled_2024-08-22_21-59-40](https://github.com/user-attachments/assets/c3d4071d-3a97-44ab-a575-bda7b7e53f74)
-Made by: Ingrith Barbosa
+_Made by: Ingrith Barbosa_
 ## Empathy map for a university employee
 ![Untitled_2024-08-22_22-00-49](https://github.com/user-attachments/assets/10c6e2a2-ac11-4578-aef9-1c0463b87e25)
-Made by: Ingrith Barbosa
+_Made by: Ingrith Barbosa_
 ## Empathy map for a university student
 ![Persona Empathy Map](https://github.com/user-attachments/assets/189f0f91-dbb5-48de-abf5-2685d3377301)  
-Made by: Tomas Angel
+_Made by: Tomas Angel_
 ## Empathy map for a irregular university visitor
 ![image](https://github.com/user-attachments/assets/208bba74-e16a-4b75-8a3e-25e3662411ba)  
-Made by: Juan Manuel Pérez
+_Made by: Juan Manuel Pérez_
 
 ***
 
@@ -93,6 +93,10 @@ This is a Type 3 question as it is of interest to the development team, helping 
 The idea of this question is to gather as much information of the days in which most people (teachers, faculty members, students, others) go to campus. This could help distribute classes more evenly throughout the week and avoid a very high volume of people at university some days more than others. Author: Tomas Angel
 10. _Type 5_: 
 Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
+11.
+12.
+13.
+14.
 
 ***
 
