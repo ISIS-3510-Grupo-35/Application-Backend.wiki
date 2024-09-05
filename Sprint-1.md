@@ -39,12 +39,36 @@ _Author: Tomas Angel_
 
 # Personas
 ## User personas
+### Persona with an irregular schedule
+![WhatsApp Image 2024-08-22 at 22 02 04](https://github.com/user-attachments/assets/d462a2d3-4d04-43ae-b501-673f442bffef)  
+Made by: Tomas Angel
+### Persona with a regular schedule
+![persona_2 drawio (1)](https://github.com/user-attachments/assets/6784c6d6-cb8e-4a55-8818-2db77849efb6)  
+By: Felipe Nunez
+### Persona for business owners
+![Persona](https://github.com/user-attachments/assets/57263fe0-9948-41e3-97fd-523bb3547f10)
+Made by: Ingrith Barbosa
 
 ## Analytics persona
+### Analytics persona
+![Móviles-12](https://github.com/user-attachments/assets/16790ad4-c496-42bc-8d47-4fb24d1e7034)
+Author: Tomas Angel
 
 ***
 
 # Empathy maps
+## Empathy map for a parking lot owner
+![Untitled_2024-08-22_21-59-40](https://github.com/user-attachments/assets/c3d4071d-3a97-44ab-a575-bda7b7e53f74)
+Made by: Ingrith Barbosa
+## Empathy map for a university employee
+![Untitled_2024-08-22_22-00-49](https://github.com/user-attachments/assets/10c6e2a2-ac11-4578-aef9-1c0463b87e25)
+Made by: Ingrith Barbosa
+## Empathy map for a university student
+![Persona Empathy Map](https://github.com/user-attachments/assets/189f0f91-dbb5-48de-abf5-2685d3377301)  
+Made by: Tomas Angel
+## Empathy map for a irregular university visitor
+![image](https://github.com/user-attachments/assets/208bba74-e16a-4b75-8a3e-25e3662411ba)  
+Made by: Juan Manuel Pérez
 
 ***
 
