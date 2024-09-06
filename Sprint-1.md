@@ -93,9 +93,10 @@ This is a Type 3 question as it is of interest to the development team, helping 
 The idea of this question is to gather as much information of the days in which most people (teachers, faculty members, students, others) go to campus. This could help distribute classes more evenly throughout the week and avoid a very high volume of people at university some days more than others. Author: Tomas Angel
 10. _Type 5_: 
 Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
-11.
-12.
-13.
+New Questions
+11._Type 1_: How often do users experience slow load times when searching for available parking spots? This targets performance issues related to the speed of retrieving parking spot data, a crucial aspect of user experience that can indicate server or database lag.
+12._Type 3_:How frequently do users update or modify their reservations? This question is aimed at analyzing user engagement with the flexibility of the booking system, providing insights on whether additional features or adjustments are needed to improve usability.
+13._Type 4_: What is the pattern of parking lot occupancy throughout the day, and in what order do parking spaces tend to fill up? This question helps identify trends and behaviors related to how parking spots are occupied over time, which can inform strategies for managing parking availability and user experience.
 14.
 
 ***
