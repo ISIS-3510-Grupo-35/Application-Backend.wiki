@@ -117,8 +117,8 @@ _Author: Felipe Nunez_
 |ID|Scenario|
 |-|-|
 |1|A university student with a regular schedule opens the parking management app on their phone while heading to campus for their classes. They need to find a nearby parking spot quickly to avoid being late. The app displays a map with nearby parking lots and real-time availability information. The student selects a parking lot from the list, and the app shows the number of available spots, helping the student find a convenient parking option before their next class starts.|
-|2| A student with a regular schedule who doesn't want to make the huge line for paying. They select the payment option, enter payment details, and complete the transaction. The app processes the payment, updates the spot’s status, and provides a receipt, allowing the student to focus on their classes without worrying about parking fees.|
-|3||
+|2| A student with a regular schedule who doesn't want to make the huge line for paying. They select the payment option, enter payment details, and complete the transaction. The app processes the payment, updates the spot’s status, and provides a receipt, allowing the student to reduce time in a queue.|
+|3|A university staff member with an regular schedule uses the app to reserve a parking spot. They choose a parking lot with available spaces, select a time slot, and enter payment details. The app confirms the reservation by marking the spot as unavailable for the selected time and sends a confirmation notification. This ensures the staff member has a guaranteed spot despite their unpredictable schedule.|
 |4||
 |5||
 |6||
