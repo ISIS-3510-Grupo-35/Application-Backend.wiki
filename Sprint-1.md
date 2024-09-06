@@ -114,6 +114,17 @@ _Author: Felipe Nunez_
 
 # FS Funtional scenarios
 
+|ID|Scenario|
+|1|A university student with a regular schedule opens the parking management app on their phone while heading to campus for their classes. They need to find a nearby parking spot quickly to avoid being late. The app displays a map with nearby parking lots and real-time availability information. The student selects a parking lot from the list, and the app shows the number of available spots, helping the student find a convenient parking option before their next class starts.|
+|2||
+|3||
+|4||
+|5||
+|6||
+|7||
+|8||
+
+
 ***
 
 # Quality scenarios
