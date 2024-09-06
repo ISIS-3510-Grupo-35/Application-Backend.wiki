@@ -120,10 +120,10 @@ _Author: Felipe Nunez_
 |2| A student with a regular schedule who doesn't want to make the huge line for paying. They select the payment option, enter payment details, and complete the transaction. The app processes the payment, updates the spot’s status, and provides a receipt, allowing the student to reduce time in a queue.|Juan Manuel Pérez|
 |3|A university staff member with an regular schedule uses the app to reserve a parking spot. They choose a parking lot with available spaces, select a time slot, and enter payment details. The app confirms the reservation by marking the spot as unavailable for the selected time and sends a confirmation notification. This ensures the staff member has a guaranteed spot.|Juan Manuel Pérez|
 |4|A university visitor with an irregular schedule needs to find parking information. They open the parking management app to check the locations of available parking spots and their prices. As the visitor is not familiar with the parking options at the university and is trying to plan their visit. The app responds by displaying a map with the locations of various parking lots, along with detailed pricing information for each lot. This allows the visitor to select the most convenient and cost-effective parking option based on their unpredictable schedule.|Juan Manuel Pérez|
-|5||
-|6||
-|7||
-|8||
+|5|The business owner needs to update the pricing for their parking lot. They access the pricing management section of the app, enter new pricing information, and save the changes. The app updates the pricing details across all user interfaces and confirms the update with a notification.|Juan Manuel Pérez|
+|6||Juan Manuel Pérez|
+|7||Juan Manuel Pérez|
+|8||Juan Manuel Pérez|
 
 
 ***
