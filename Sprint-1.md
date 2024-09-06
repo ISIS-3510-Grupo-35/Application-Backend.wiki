@@ -96,13 +96,13 @@ Which parking lots around campus are most frequently booked during peak hours (e
 
 New Questions
 
-11._Type 1_: How often do users experience slow load times when searching for available parking spots? This targets performance issues related to the speed of retrieving parking spot data, a crucial aspect of user experience that can indicate server or database lag.
+11. _Type 1_: How often do users experience slow load times when searching for available parking spots? This targets performance issues related to the speed of retrieving parking spot data, a crucial aspect of user experience that can indicate server or database lag.
 
-12._Type 3_:How frequently do users update or modify their reservations? This question is aimed at analyzing user engagement with the flexibility of the booking system, providing insights on whether additional features or adjustments are needed to improve usability.
+12. _Type 3_:How frequently do users update or modify their reservations? This question is aimed at analyzing user engagement with the flexibility of the booking system, providing insights on whether additional features or adjustments are needed to improve usability.
 
-13._Type 4_: What is the pattern of parking lot occupancy throughout the day, and in what order do parking spaces tend to fill up? This question helps identify trends and behaviors related to how parking spots are occupied over time, which can inform strategies for managing parking availability and user experience.
+13. _Type 4_: What is the pattern of parking lot occupancy throughout the day, and in what order do parking spaces tend to fill up? This question helps identify trends and behaviors related to how parking spots are occupied over time, which can inform strategies for managing parking availability and user experience.
 
-14._Type 5_:
+14. _Type 5_:"How can user engagement data (frequency of app use, reservation patterns, parking lot preferences) be analyzed alongside app performance metrics (load times, errors) to determine the most profitable features to promote through premium services or advertising partnerships, while also improving overall app stability and user satisfaction?" It ties app telemetry (Type 1) — specifically performance metrics like load times and errors — to direct user experience improvements (Type 2) by identifying how these issues affect overall satisfaction and engagement. It further touches on feature analysis (Type 3) by analyzing user engagement and reservation patterns to determine which features should be prioritized or promoted. Lastly, it incorporates benefits from data (Type 4) by leveraging this engagement data to uncover opportunities for monetization through premium services or advertising, thus covering several critical business decision areas.
 
 ***
 
