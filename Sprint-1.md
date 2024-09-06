@@ -34,7 +34,7 @@ Our app provides a convenient and efficient solution for campus parking by offer
 ***
 
 # Context canvas
-![image](https://github.com/user-attachments/assets/d86da113-9fab-4f0e-b2a8-426174b16ca9)
+![image](https://github.com/user-attachments/assets/b1af3797-5c89-4f06-b8b2-0c486385b275)
 _Author: Juan Manuel Perez_
 
 ***
