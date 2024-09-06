@@ -123,7 +123,7 @@ _Author: Felipe Nunez_
 |5|The business owner needs to update the pricing for their parking lot. They access the pricing management section of the app, enter new pricing information, and save the changes. The app updates the pricing details across all user interfaces and confirms the update with a notification.|Juan Manuel Pérez|
 |6|The business owner needs to track and receive payment for reservations made at their parking lot while managing the risk of no-shows. They access the reservations management section of the app, navigate to the "Payments" tab, and review the list of completed reservations along with their payment statuses. The app displays a summary of payments received, including transaction details and amounts, and highlights reservations where the client did not show up.|Juan Manuel Pérez|
 |7|The analytics persona needs to analyze trends in user behavior over the past month. They access the analytics dashboard, select the appropriate time range and data parameters, and generate the report. The app collects this data continuously from user interactions, reservations, payments, and real-time parking availability updates.|Juan Manuel Pérez|
-|8||Juan Manuel Pérez|
+|8|A student with a regular schedule needs to check the status of their parking reservation before heading to campus. They open the app and navigate to the “My Reservations” section. The app displays the reservation details, including the reserved time slot and parking lot location, allowing the student to confirm their reservation and plan their arrival accordingly.|Juan Manuel Pérez|
 
 
 ***
