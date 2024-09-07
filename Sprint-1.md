@@ -11,6 +11,7 @@
 10. [VD Map](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-1#vd-map)
 11. [Funtional scenarios](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-1#fs-funtional-scenarios)
 12. [Quality scenarios](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-1#quality-scenarios)
+13. [Ethical component reflection](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-1/_edit#ethical-component-reflection)
 
 # Selected problem
 We selected a problem we as students have experienced in the past and even more so in recent years, as the amount of university students reaches all time highs; parking lots around campus. It's becoming harder to find good parking lots where the price is reasonable and you feel safe leaving your car there. There are some prefered parking lots by students, which means that by 8am, all parking slots in this location are already taken, and have been for some time, with students arriving as early as 6am in order to park here. We noticed that if a student had class later in the day (at 11 am for example) it would be imposible for him to get a parking slot there and sometimes the alternative options people know about are already taken as well because of the amount of students, professors, faculty members and differente people gather on campus. So, how is someone supposed to know different parking lots available around campus, the amount of slots avaible at a certain time in campus, and how much they cost if its not trying them one by one? _Author: Tomas Angel_
@@ -155,5 +156,8 @@ _Author: Felipe Nunez_
 |7|System crash due to failure|Availability, recoverability and fault tolerance|The application is functioning normally during peak hours when many users are attempting to make reservations.|A failure in the main server causes a system crash while users are making reservations.|The system automatically detects the failure and switches to a secondary server in less than 30 seconds. Pending transactions are restored without data loss or duplication of charges.|Ingrith Barbosa|
 |8|Attack during a payment.|Security|A user attempts to make a payment through the application to reserve a parking spot. |An attacker tries to intercept the credit card data. |The payment data is encrypted using SSL/TLS, and the application uses a certified payment provider to secure transactions. Any attempt to intercept or modify the payment data is blocked.|Ingrith Barbosa|
 
+***
+# Ethical component reflection 
+You can watch our video [here](https://youtu.be/ViHOLPVIMoo)
 
-
+[Back to top](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-1/_edit#table-of-contents)
