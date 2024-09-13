@@ -6,7 +6,7 @@
 * [Sprint 1](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-1)
 ***
 #### Sprint 2
-* [MS6](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS5)
+
 ***
 #### Sprint 3
 ***
