@@ -40,7 +40,7 @@ _Author: Ingrith Barbosa_
 
 _Author: Ingrith Barbosa and Tomas Angel_
 
-### Navegational pattern
+### Navigational pattern
 
 The navegation pattern consists mainly in the bottom tab bar with the icons which is a representation of the flat navigation pattern. The tab bar items or main capabilities are, the first icon resembles a pin to indicate where you are located, and by pressing this button you can see your reservation history with all the parking lots and the maps. The next icon is a magnifing glass, which works as a search view. In the search bar you can indicate the name of the parking lot or the name of the university you are going to visit, and it will show you options from that university or the parking lot you are looking for. The next icon is a heart, which will show you a list of your favorite parking lots which you yourself can safe for later use. Last but not least, there is the profile icon, which will show you important information on the user; whether he/she is a driver or a parking lot owner. In case the user is a parking lot owner, he can upload his parking lot to the app and specify the details of the different schedules he has and the pricing information. He can also transfer the money he has on the app to bank accounts elsewhere. For this course and the app, we will simulate the use of virtual currency, we will no operate with real money. Another navegation decision on the app, is that if a person is going to reserve a parking spot, he will need to pay before hand and there will be a charge fee for the app usage, as well as the fee from the parking lot.
 
