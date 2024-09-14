@@ -22,19 +22,18 @@ We used the Fontjoy platform to generate font combinations that we liked and fou
 ![Pink White Minimalist App Login Page Mobile Prototype](https://github.com/user-attachments/assets/6799161c-b662-40f7-90f6-66cb3dc43635)  
 Within the Fontjoy platform, we found Brandmark.io, which creates the entire design around a brand. We provided the name, slogan, and a couple of keywords to generate the logo and the typography for the name. The one we liked the most was the one presented, to which we applied the chosen colors and fonts.
 ### UI prototype
-![Captura de pantalla 2024-09-13 171837](https://github.com/user-attachments/assets/f6c0ffc2-b05c-43d4-a994-9ed9eebb716d)
-![Captura de pantalla 2024-09-13 171856](https://github.com/user-attachments/assets/32ec2839-906c-49e5-b27a-60611739a072)
-![Captura de pantalla 2024-09-13 171910](https://github.com/user-attachments/assets/91b40662-f69c-4ce8-bedb-694d18b6c45a)
-![Captura de pantalla 2024-09-13 171923](https://github.com/user-attachments/assets/d5d7821d-0af6-4955-99f7-d8820533d0fa)
-![Captura de pantalla 2024-09-13 171939](https://github.com/user-attachments/assets/ca67aafa-2101-44bb-8c37-a6865504820d)
-![Captura de pantalla 2024-09-13 171956](https://github.com/user-attachments/assets/1105d077-80a4-41e2-8747-210c282cc255)
-![Captura de pantalla 2024-09-13 172016](https://github.com/user-attachments/assets/83f3b8d0-67aa-4bef-b075-ec6c44aa6c94)
-![Captura de pantalla 2024-09-13 172026](https://github.com/user-attachments/assets/ece1c2cb-c5dd-4225-a4ca-77ed7eb632a9)
-![Captura de pantalla 2024-09-13 172048](https://github.com/user-attachments/assets/3efc1745-5b2f-4ed8-9f19-0271b879d964)
-![Captura de pantalla 2024-09-13 172059](https://github.com/user-attachments/assets/50cb1085-b8a2-473c-a366-399dc16a50cf)
-![Captura de pantalla 2024-09-13 172113](https://github.com/user-attachments/assets/a82df6c3-9d5a-4e4b-ae94-75a962ebf432)
-![Captura de pantalla 2024-09-13 172122](https://github.com/user-attachments/assets/d9438068-d011-4591-9b6d-b1562137ced4)
-![Captura de pantalla 2024-09-13 172132](https://github.com/user-attachments/assets/a0c84db5-a2fd-4a19-a9ab-b41d7d00e415)
+<img width="221" alt="Screenshot 2024-09-13 at 11 21 23 PM" src="https://github.com/user-attachments/assets/6e4ce41a-0100-41b4-9355-e9db8c987e89">
+<img width="222" alt="Screenshot 2024-09-13 at 11 21 32 PM" src="https://github.com/user-attachments/assets/7e46a5a2-14e6-41cc-a86b-70121e9e6bef">
+<img width="225" alt="Screenshot 2024-09-13 at 11 21 43 PM" src="https://github.com/user-attachments/assets/c955b925-afc0-4802-b71b-67de8ed03fb4">
+<img width="221" alt="Screenshot 2024-09-13 at 11 21 52 PM" src="https://github.com/user-attachments/assets/672cd32e-c77b-43fe-9a4f-b823d9cec8aa">
+<img width="222" alt="Screenshot 2024-09-13 at 11 21 58 PM" src="https://github.com/user-attachments/assets/e0275908-0aa9-44b8-aeff-bee8d58d075c">
+<img width="202" alt="Screenshot 2024-09-13 at 11 22 38 PM" src="https://github.com/user-attachments/assets/16bc659f-031e-41cd-bdcc-a6572346f769">
+<img width="212" alt="Screenshot 2024-09-13 at 11 22 47 PM" src="https://github.com/user-attachments/assets/02a17aba-1d27-468c-96ec-e962892ce47e">
+<img width="211" alt="Screenshot 2024-09-13 at 11 22 56 PM" src="https://github.com/user-attachments/assets/ca024884-12d5-42d6-bc06-3cf21c01df9e">
+<img width="217" alt="Screenshot 2024-09-13 at 11 23 04 PM" src="https://github.com/user-attachments/assets/b5881879-c75a-4d3a-aaa9-954f5334a678">
+<img width="218" alt="Screenshot 2024-09-13 at 11 23 12 PM" src="https://github.com/user-attachments/assets/2f291660-c5af-419c-9dbb-e1cd8aa5b694">
+<img width="218" alt="Screenshot 2024-09-13 at 11 23 19 PM" src="https://github.com/user-attachments/assets/b24b4209-0733-40a5-a5e7-75e4914f50f4">
+<img width="216" alt="Screenshot 2024-09-13 at 11 23 26 PM" src="https://github.com/user-attachments/assets/98344f68-18c3-4fe2-a3b4-9248a11161b6">
 
 
 ### Navegational pattern
@@ -42,5 +41,3 @@ The navegation pattern consists mainly in the buttom bar with the icons. The fir
 
 In case you want to see the prototype, you can access this [link](https://www.canva.com/design/DAGODF6uBjo/lKx5X76ZI9_-VSIoFo1bAQ/edit?utm_content=DAGODF6uBjo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
 
-
-<img width="221" alt="Screenshot 2024-09-13 at 11 21 23 PM" src="https://github.com/user-attachments/assets/6e4ce41a-0100-41b4-9355-e9db8c987e89">
