@@ -12,15 +12,17 @@ Our app provides a convenient and efficient solution for campus parking by offer
 We started by working with yellow and black, which are representative colors of parking lots in Bogotá. Later, we used the platform Coolors, which generates color palettes, and introduced the colors we wanted to include, letting it generate the rest. Finally, we conducted a contrast test between the background and foreground colors, ensuring that all the combinations we used passed the test.   
 ![Captura de pantalla 2024-09-13 173815](https://github.com/user-attachments/assets/42547eaa-bcf8-4311-830d-c8be7c0364e3)
 ![Captura de pantalla 2024-09-13 173935](https://github.com/user-attachments/assets/3ee5c8a2-33be-45d5-8a9d-2a581a159eac)
-![Captura de pantalla 2024-09-13 174028](https://github.com/user-attachments/assets/df6d874e-cc28-4a8f-9578-240c12e84074)
-
+![Captura de pantalla 2024-09-13 174028](https://github.com/user-attachments/assets/df6d874e-cc28-4a8f-9578-240c12e84074)  
+_Author: Ingrith Barbosa_
 ### Fonts
 ![Captura de pantalla 2024-09-13 170549](https://github.com/user-attachments/assets/dbb28904-064a-48b2-a935-51ee047733ac)  
 We used the Fontjoy platform to generate font combinations that we liked and found visually appealing for the app. We found the Poppins font, which we chose as the main one, incorporating it into the logo and the app's name. After generating several combinations, the one we liked the most was with Open Sans.  
+_Author: Ingrith Barbosa_
 ### Icons and images
 ![Captura de pantalla 2024-09-12 225447](https://github.com/user-attachments/assets/0dcdbc9c-e298-42d1-9dd9-fa2555d083fa)  
 ![Pink White Minimalist App Login Page Mobile Prototype](https://github.com/user-attachments/assets/6799161c-b662-40f7-90f6-66cb3dc43635)  
-Within the Fontjoy platform, we found Brandmark.io, which creates the entire design around a brand. We provided the name, slogan, and a couple of keywords to generate the logo and the typography for the name. The one we liked the most was the one presented, to which we applied the chosen colors and fonts.
+Within the Fontjoy platform, we found Brandmark.io, which creates the entire design around a brand. We provided the name, slogan, and a couple of keywords to generate the logo and the typography for the name. The one we liked the most was the one presented, to which we applied the chosen colors and fonts.  
+_Author: Ingrith Barbosa_
 ### UI prototype
 <img width="221" alt="Screenshot 2024-09-13 at 11 21 23 PM" src="https://github.com/user-attachments/assets/6e4ce41a-0100-41b4-9355-e9db8c987e89">
 <img width="222" alt="Screenshot 2024-09-13 at 11 21 32 PM" src="https://github.com/user-attachments/assets/7e46a5a2-14e6-41cc-a86b-70121e9e6bef">
@@ -36,6 +38,7 @@ Within the Fontjoy platform, we found Brandmark.io, which creates the entire des
 <img width="218" alt="Screenshot 2024-09-13 at 11 23 19 PM" src="https://github.com/user-attachments/assets/b24b4209-0733-40a5-a5e7-75e4914f50f4">
 <img width="216" alt="Screenshot 2024-09-13 at 11 23 26 PM" src="https://github.com/user-attachments/assets/98344f68-18c3-4fe2-a3b4-9248a11161b6">
 
+_Author: Ingrith Barbosa and Tomas Angel_
 
 ### Navegational pattern
 
