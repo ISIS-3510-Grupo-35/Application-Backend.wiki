@@ -26,6 +26,7 @@ Within the Fontjoy platform, we found Brandmark.io, which creates the entire des
 <img width="222" alt="Screenshot 2024-09-13 at 11 21 32 PM" src="https://github.com/user-attachments/assets/7e46a5a2-14e6-41cc-a86b-70121e9e6bef">
 <img width="225" alt="Screenshot 2024-09-13 at 11 21 43 PM" src="https://github.com/user-attachments/assets/c955b925-afc0-4802-b71b-67de8ed03fb4">
 <img width="221" alt="Screenshot 2024-09-13 at 11 21 52 PM" src="https://github.com/user-attachments/assets/672cd32e-c77b-43fe-9a4f-b823d9cec8aa">
+<img width="223" alt="Screenshot 2024-09-13 at 11 27 47 PM" src="https://github.com/user-attachments/assets/b91946a1-95d0-4314-93ce-a623bed56f3e">
 <img width="222" alt="Screenshot 2024-09-13 at 11 21 58 PM" src="https://github.com/user-attachments/assets/e0275908-0aa9-44b8-aeff-bee8d58d075c">
 <img width="202" alt="Screenshot 2024-09-13 at 11 22 38 PM" src="https://github.com/user-attachments/assets/16bc659f-031e-41cd-bdcc-a6572346f769">
 <img width="212" alt="Screenshot 2024-09-13 at 11 22 47 PM" src="https://github.com/user-attachments/assets/02a17aba-1d27-468c-96ec-e962892ce47e">
