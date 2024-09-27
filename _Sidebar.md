@@ -8,6 +8,7 @@
 #### Sprint 2
 * [MS6](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS6-deliverable)
 * [MS7](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/MS7)
+* [Sprint 2](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2)
 ***
 #### Sprint 3
 ***
