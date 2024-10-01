@@ -77,6 +77,7 @@ User, is also associated with a Reservation, as the goal of the app is present a
 |licensePlate|string|
 |status|Status|
 In Reservation, the "licensePlate" is an attribute in order for the owner of the parkinglot to know the car that will be parking, and the Status is an abstract object in which there are 4 posible choices: pending, paid, cancelled, and onGoing. This abstract also applies to the status in Transaction, an object that is also associated with User. A reservation needs a transaction, and a transaction can only be associated with 1 reservation. The transaction is also associated with User, as part of the solution is to transfer money from one user to another. Another abstract object used in Transaction is PaymentMethod which has 3 options of payment: debitCard, creditCard, and cash. The full list of attributes for Transaction goes as follows:
+
 ### Transaction
 |Attribute|Datatype|
 |-|-|
