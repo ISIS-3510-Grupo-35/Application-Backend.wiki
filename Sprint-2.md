@@ -27,8 +27,8 @@ Which parking lots around campus are most frequently booked during peak hours (e
 # Analytics pipeline
 Before starting with the analytics pipeline, we considered the UML diagram of the entire application thinking of the different elements we would be needing. The diagram looks like this:
 ![UniPark (1)](https://github.com/user-attachments/assets/db5e08d5-7909-47a2-9987-00428a12f3e8)
-We thought of 5 classes, which are _User_, _ParkingLot_, _Reservation_, _Transaction_, and _Review_. For all of the classes, there is a respective id associated, but thinking on security practices, we implemented a uuid, which means that the id will be a combination of letters and numbers. In our case, we are using Firebase for the backend, and this platform had different funtionalities such as assigning uuid's.
-The complete list of attributes for User goes as follows:
+We thought of 5 classes, which are _User_, _ParkingLot_, _Reservation_, _Transaction_, and _Review_. For all of the classes, there is a respective id associated, but thinking on secure practices, we implemented a uuid, which means that the id will be a combination of letters and numbers. In our case, we are using Firebase for the backend, and this platform had different funtionalities such as assigning uuid's.
+The complete list of attributes for the class _User_ goes as follows:
 ### User
 |Attribute|Datatype|
 |-|-|
@@ -55,7 +55,7 @@ The attribute of "isDriver" is a boolean because if the value is _true_ then it 
 |flatRatePrice|float|
 |averageRating|float|
 
-Both ParkingLot and User have a connection with Review, as a user can make a review of a parking lot. The parking lot can have zero or more reviews, and a review can only belong to one review. Likewise, the review can only belong to one user, but a user can make 0 or multiple reviews. The full list of attributes for Review goes as follows:
+Both _ParkingLot _and _User _have a connection with _Review_, as a user can make a review of a parking lot. The parking lot can have zero or more reviews, and a review can only belong to one review. Likewise, the review can only belong to one user, but a user can make 0 or multiple reviews. The full list of attributes for _Review _goes as follows:
 ### Review
 |Attribute|Datatype|
 |-|-|
@@ -65,7 +65,7 @@ Both ParkingLot and User have a connection with Review, as a user can make a rev
 |rating|int|
 |description|string|
 
-User, is also associated with a Reservation, as the goal of the app is present a solution to students, staff members and visitors a solution to the parking problems they may experience. One user can make 0 or multiple reservations, but a reservation can only belong to one user. The full list of attributes for Review goes as follows:
+_User_, is also associated with a _Reservation_, as the goal of the app is present a solution to students, staff members and visitors a solution to the parking problems they may experience. One user can make 0 or multiple reservations, but a reservation can only belong to one user. The full list of attributes for _Reservation_ goes as follows:
 
 ### Reservation
 |Attribute|Datatype|
@@ -78,7 +78,7 @@ User, is also associated with a Reservation, as the goal of the app is present a
 |licensePlate|string|
 |status|Status|
 
-In Reservation, the "licensePlate" is an attribute in order for the owner of the parkinglot to know the car that will be parking, and the Status is an abstract object in which there are 4 posible choices: pending, paid, cancelled, and onGoing. This abstract also applies to the status in Transaction, an object that is also associated with User. A reservation needs a transaction, and a transaction can only be associated with 1 reservation. The transaction is also associated with User, as part of the solution is to transfer money from one user to another. Another abstract object used in Transaction is PaymentMethod which has 3 options of payment: debitCard, creditCard, and cash. The full list of attributes for Transaction goes as follows:
+In _Reservation_, the "licensePlate" is an attribute in order for the owner of the parkinglot to know the car that will be parking, and the Status is an abstract object in which there are 4 posible choices: pending, paid, cancelled, and onGoing. This abstract also applies to the status in Transaction, an object that is also associated with User. A reservation needs a transaction, and a transaction can only be associated with 1 reservation. The transaction is also associated with _User_, as part of the solution is to transfer money from one user to another. Another abstract object used in _Transaction _is _PaymentMethod _which has 3 options of payment: debitCard, creditCard, and cash. The full list of attributes for _Transaction _goes as follows:
 
 ### Transaction
 |Attribute|Datatype|
