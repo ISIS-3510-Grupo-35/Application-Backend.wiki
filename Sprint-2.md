@@ -25,11 +25,76 @@ Which parking lots around campus are most frequently booked during peak hours (e
 14. _Type 5_:"How can user engagement data (frequency of app use, reservation patterns, parking lot preferences) be analyzed alongside app performance metrics (load times, errors) to determine the most profitable features to promote through premium services or advertising partnerships, while also improving overall app stability and user satisfaction?" It ties app telemetry (Type 1) — specifically performance metrics like load times and errors — to direct user experience improvements (Type 2) by identifying how these issues affect overall satisfaction and engagement. It further touches on feature analysis (Type 3) by analyzing user engagement and reservation patterns to determine which features should be prioritized or promoted. Lastly, it incorporates benefits from data (Type 4) by leveraging this engagement data to uncover opportunities for monetization through premium services or advertising, thus covering several critical business decision areas.
 
 # Analytics pipeline
+Before starting with the analytics pipeline, we considered the UML diagram of the entire application thinking of the different elements we would be needing. The diagram looks like this:
+![UniPark (1)](https://github.com/user-attachments/assets/db5e08d5-7909-47a2-9987-00428a12f3e8)
+We thought of 5 classes, which are _User_, _ParkingLot_, _Reservation_, _Transaction_, and _Review_. For all of the classes, there is a respective id associated, but thinking on security practices, we implemented a uuid, which means that the id will be a combination of letters and numbers. In our case, we are using Firebase for the backend, and this platform had different funtionalities such as assigning uuid's.
+The complete list of attributes for User goes as follows:
+### User
+|Attribute|Datatype|
+|-|-|
+|id|string|
+|fullname|string|
+|password|string|
+|email|string|
+|isDriver|Boolean|
+|balance|BigInt|
+|favoriteParkingLot|arrayList [ ]|
+
+The attribute of "isDriver" is a boolean because if the value is _true_ then it means that the user is a driver, but if it is _false_ then it means that he is a parking lot owner. Each user can have 0 or multiple favorite parking lots, and a parking lot should have just one owner. Likewise, a parking lot is owned by just one user, and a user could have 0 or 1 parking lot associated. The full list of attributes for ParkingLot looks as follows:
+### ParkingLot
+|Attribute|Datatype|
+|-|-|
+|id|string|
+|userId (FK)|string|
+|schedule|Datetime|
+|capacity|int|
+|price/min|float|
+|direction|string|
+|latitud|float|
+|longitud|float|
+|flatRatePrice|float|
+|averageRating|float|
+
+Both ParkingLot and User have a connection with Review, as a user can make a review of a parking lot. The parking lot can have zero or more reviews, and a review can only belong to one review. Likewise, the review can only belong to one user, but a user can make 0 or multiple reviews. The full list of attributes for Review goes as follows:
+### Review
+|Attribute|Datatype|
+|-|-|
+|id|string|
+|userId (FK)|string|
+|parkingLotId (FK)|string|
+|rating|int|
+|description|string|
+
+User, is also associated with a Reservation, as the goal of the app is present a solution to students, staff members and visitors a solution to the parking problems they may experience. One user can make 0 or multiple reservations, but a reservation can only belong to one user. The full list of attributes for Review goes as follows:
+### Reservation
+|Attribute|Datatype|
+|-|-|
+|id|string|
+|userId (FK)|string|
+|parkingLotId (FK)|string|
+|arrivalTime|DateTime|
+|departureTime|DateTime|
+|licensePlate|string|
+|status|Status|
+In Reservation, the "licensePlate" is an attribute in order for the owner of the parkinglot to know the car that will be parking, and the Status is an abstract object in which there are 4 posible choices: pending, paid, cancelled, and onGoing. This abstract also applies to the status in Transaction, an object that is also associated with User. A reservation needs a transaction, and a transaction can only be associated with 1 reservation. The transaction is also associated with User, as part of the solution is to transfer money from one user to another. Another abstract object used in Transaction is PaymentMethod which has 3 options of payment: debitCard, creditCard, and cash. The full list of attributes for Transaction goes as follows:
+### Transaction
+|Attribute|Datatype|
+|-|-|
+|id|string|
+|senderUserId (FK)|string|
+|receiverUserId (FK)|string|
+|reservationId (FK)|string|
+|totalCost|float|
+|paymentMethod|PaymentMethod|
+|transactionDate|DateTime|
+|status|Status|
+
+In Firebase, we created a "collection" for each of the tables
+
 - Diagram
 - Explanation
 
 # Architectural design
-1 for each member
 
 # List of implemented features
 
