@@ -126,8 +126,17 @@ DAOs are used within the Model layer to handle interactions with the database. I
 The Singleton pattern ensures only one instance of a component, in this case it is the Repository connection settings. This global instance provides consistent access to data and settings across the application especially the DAOS when sending the requests. 
 
 # List of implemented features
+Currently, the application has the following functionalities: 
+* Log in
+* Log out
+* Create a user as a driver or parking lot owner
+* Search locations on the map
+* View parking spots near the location
+* See parking spot details
+* Filter by highest-rated parking spots
+* View the user profile.
 
-## Sensor of phone:
+## Functionality that uses one sensor of the phone
 The application for Android and iOS uses the phone’s GPS to locate the user on the map. To access the location, the corresponding authorization is requested, indicating that it is necessary to show nearby parking spots and ensure the correct functioning of the application.
 
 ## Functionality that answers type 2 question
@@ -138,7 +147,7 @@ Flutter:
 - Show Pop-up if near the parking spot to save the car and when near pop up showing to leave.
 
 ## Funtionality that allows users authentication
-- Authentication using email and password. 
+The functionality that enables user authentication is achieved through the Firebase Authentication platform. It allows users to create an account with an email and password and access the application's features using these credentials.
 
 ## Funtionality that uses external services
 As an external service, we use Firebase, a mobile application development platform by Google that offers powerful features for building, managing, and improving applications. Some of the standout features of the Google Firebase platform include databases, authentication, push notifications, analytics, file storage, and more. Specifically for our application, we have deployed the database in Firebase Firestore, utilize the authentication service, and will address business questions through the analytics engine it provides.
