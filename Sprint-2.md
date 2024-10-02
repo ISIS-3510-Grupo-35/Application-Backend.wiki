@@ -106,7 +106,26 @@ The analytics pipeline begins by capturing data directly through the mobile app,
 
 ![image](https://github.com/user-attachments/assets/1881e7dc-b3cd-493b-ba5e-8bf8133392fc)
 
+Rationale:
+The Architecture displayed was chosen for the following reasons:
+Architectural Style: Client - Server
+The architecture follows a Client-Server style to separate the client-side application (mobile app) from the server-side backend (Firebase). This approach allows the client to focus on the views and user interactions while data storage, processing, and real-time synchronization tasks to the server. The mobile app communicates with Firebase through a network interface specifically an API REST.
 
+Architectural Pattern: MVVM
+The Model-View-ViewModel (MVVM) pattern is used to separate the user interface (View) from the data handling (ViewModel), which in turn interacts with the data and business layer (Model). This separation of concerns makes the architecture more maintainable as it is decoupled. In the mobile application, the View layer is responsible for rendering the UI components, while the ViewModel (Observer, App Service) handles user interactions, notifies the View about data changes, and fetches data from the Model layer. This setup allows real-time data updates for example the location service creating dynamism in the UI without tightly coupling the UI components with the business logic.
+
+Design Patterns:
+Observer:
+The Observer pattern is implemented in the ViewModel layer to notify Views of any changes in the underlying data. This ensures that the UI is always in sync with the latest data in real time. For example, if data in the Firebase Firestore database changes, the Observer pattern will propagate these changes to the View, triggering an automatic UI update without requiring direct intervention in the View layer.
+
+Repository:
+The Repository pattern is employed to abstract data access logic from the ViewModel. It serves as a single source of truth by managing data from both the local database (Local DB) and Firebase (Firestore). This pattern allows the mobile app to handle real-time modifications seamlessly, as the Repository can decide whether to fetch data locally or from the cloud based on availability and network conditions.
+
+DAO (Data Access Object):
+DAOs are used within the Model layer to handle interactions with the database. In this architecture, separate DAOs are used for accessing the local database (DAOs Local) and Firebase (DAOs Firebase) as based on the Repository pattern both options can happen, without connection or with connection. 
+
+Singleton:
+The Singleton pattern ensures only one instance of a component, in this case it is the Repository connection settings. This global instance provides consistent access to data and settings across the application especially the DAOS when sending the requests. 
 
 # List of implemented features
 
