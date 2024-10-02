@@ -141,6 +141,8 @@ Kotlin/Flutter:
 ## Functionality that answers type 2 question
 
 ## Functionality that is considered smart feature
+Flutter:
+- Show Pop-up if near the parking spot to save the car and when near pop up showing to leave.
 
 ## Funtionality that allows users authentication
 - Authentication using email and password. 
