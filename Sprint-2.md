@@ -99,6 +99,9 @@ In Firebase, we created a "collection" for each of the tables
 
 # Architectural design
 
+![image](https://github.com/user-attachments/assets/1881e7dc-b3cd-493b-ba5e-8bf8133392fc)
+
+
 # List of implemented features
 
 ## Implemented BQ
