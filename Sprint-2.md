@@ -1,4 +1,9 @@
-Deliverables for Sprint 2
+# Table of contents
+1. [Business questions](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#implemented-business-questions)
+2. [Analytics pipeline](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#analytics-pipeline)
+3. [Architectural design](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#architectural-design)
+4. [Implemented features](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#list-of-implemented-features)
+5. [Ethical component reflection]()
 
 # Implemented Business questions  
 1. _Type 2:_ At what time does the parking lot fill all of its availble spots?
