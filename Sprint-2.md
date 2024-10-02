@@ -94,12 +94,16 @@ In _Reservation_, the "licensePlate" is an attribute in order for the owner of t
 
 In Firebase, we created a "collection" for each of the tables
 
-- Diagram
-- Explanation
+![Blank diagram](https://github.com/user-attachments/assets/3fcc957a-7d03-4a7e-a346-3298dec13a9e)
+
+- Explanation Analytics Pipeline:
+
+The analytics pipeline begins by capturing data directly through the mobile app, using the user’s phone as the primary input device. Data is ingested through event-driven raw data transfers, capturing events such as crashes or other infrequent occurrences only when they happen, minimizing unnecessary data storage. The data is then stored in Firestore, the chosen backend-as-a-service solution, which offers real-time capabilities and robust functionality to support the application’s needs. For the analysis phase, Firebase Analytics will be utilized to process the information and generate key metrics. Finally, by linking Firebase Analytics with Google Analytics, we can obtain deeper insights and visualize critical metrics, enabling more informed decision-making based on the data flowing through this streamlined pipeline.
 
 # Architectural design
 
 ![image](https://github.com/user-attachments/assets/1881e7dc-b3cd-493b-ba5e-8bf8133392fc)
+
 
 
 # List of implemented features
