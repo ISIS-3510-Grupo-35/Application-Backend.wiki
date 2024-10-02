@@ -107,11 +107,15 @@ The analytics pipeline begins by capturing data directly through the mobile app,
 ![image](https://github.com/user-attachments/assets/1881e7dc-b3cd-493b-ba5e-8bf8133392fc)
 
 Rationale:
+
 The Architecture displayed was chosen for the following reasons:
+
 Architectural Style: Client - Server
+
 The architecture follows a Client-Server style to separate the client-side application (mobile app) from the server-side backend (Firebase). This approach allows the client to focus on the views and user interactions while data storage, processing, and real-time synchronization tasks to the server. The mobile app communicates with Firebase through a network interface specifically an API REST.
 
 Architectural Pattern: MVVM
+
 The Model-View-ViewModel (MVVM) pattern is used to separate the user interface (View) from the data handling (ViewModel), which in turn interacts with the data and business layer (Model). This separation of concerns makes the architecture more maintainable as it is decoupled. In the mobile application, the View layer is responsible for rendering the UI components, while the ViewModel (Observer, App Service) handles user interactions, notifies the View about data changes, and fetches data from the Model layer. This setup allows real-time data updates for example the location service creating dynamism in the UI without tightly coupling the UI components with the business logic.
 
 Design Patterns:
