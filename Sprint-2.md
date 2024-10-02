@@ -153,3 +153,5 @@ The functionality that enables user authentication is achieved through the Fireb
 As an external service, we use Firebase, a mobile application development platform by Google that offers powerful features for building, managing, and improving applications. Some of the standout features of the Google Firebase platform include databases, authentication, push notifications, analytics, file storage, and more. Specifically for our application, we have deployed the database in Firebase Firestore, utilize the authentication service, and will address business questions through the analytics engine it provides.
 Show the location of the parking lots on the map as a marker.
 Additionally, to display the map and locate the user and parking lots in the Android application, we used the GCP platform, which provides access to the Google Maps API.
+
+[Back to top](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#table-of-contents)
