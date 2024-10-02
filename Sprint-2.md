@@ -94,6 +94,8 @@ In _Reservation_, the "licensePlate" is an attribute in order for the owner of t
 
 In Firebase, we created a "collection" for each of the tables
 
+### The Pipeline:
+
 ![Blank diagram](https://github.com/user-attachments/assets/3fcc957a-7d03-4a7e-a346-3298dec13a9e)
 
 - Explanation Analytics Pipeline:
