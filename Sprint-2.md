@@ -152,8 +152,9 @@ Kotlin/Flutter:
 - Authentication using email and password. 
 
 ## Funtionality that uses external services
+Show the location of the parking lots on the map as a marker.
 Kotlin:
 - Apple map
 
 Flutter:
-- Google Map
+- Google Map using GCP
