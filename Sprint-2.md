@@ -140,7 +140,8 @@ The Singleton pattern ensures only one instance of a component, in this case it 
 - Calificacion mayor a 4.5
 
 ## Sensor of phone:
-GPS
+Kotlin/Flutter:
+- GPS (Location)
 
 ## Functionality that answers type 2 question
 
@@ -149,4 +150,7 @@ GPS
 ## Funtionality that allows users authentication
 
 ## Funtionality that uses external services
-Apple map
+Kotlin:
+- Apple map
+Flutter:
+- Google Map
