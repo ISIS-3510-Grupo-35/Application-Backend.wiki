@@ -127,18 +127,11 @@ The Singleton pattern ensures only one instance of a component, in this case it 
 
 # List of implemented features
 
-## Implemented BQ
-- A que hora se llena el parqueadero?
-- Que porcentaje de usuarios totales reserva con la aplicacion?
-- Que parqueaderos son mas reservados en hora pico?
-- Calificacion mayor a 4.5
-
 ## Sensor of phone:
-Realtime location of the user, and displays the information of the current location in a map.
-Kotlin/Flutter:
-- GPS (Location)
+The application for Android and iOS uses the phone’s GPS to locate the user on the map. To access the location, the corresponding authorization is requested, indicating that it is necessary to show nearby parking spots and ensure the correct functioning of the application.
 
 ## Functionality that answers type 2 question
+To answer one of the type 2 questions, we added the functionality to filter the list of parking spots by those that are highest rated. This filter allows users to view only parking spots with a rating higher than 4.5. This result is displayed directly in the application and can be accessed by the client without needing to perform additional operations. 
 
 ## Functionality that is considered smart feature
 Flutter:
@@ -148,10 +141,6 @@ Flutter:
 - Authentication using email and password. 
 
 ## Funtionality that uses external services
+As an external service, we use Firebase, a mobile application development platform by Google that offers powerful features for building, managing, and improving applications. Some of the standout features of the Google Firebase platform include databases, authentication, push notifications, analytics, file storage, and more. Specifically for our application, we have deployed the database in Firebase Firestore, utilize the authentication service, and will address business questions through the analytics engine it provides.
 Show the location of the parking lots on the map as a marker.
-
-Kotlin:
-- Apple map
-
-Flutter:
-- Google Map using GCP
+Additionally, to display the map and locate the user and parking lots in the Android application, we used the GCP platform, which provides access to the Google Maps API.
