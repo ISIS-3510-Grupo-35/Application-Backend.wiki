@@ -140,6 +140,7 @@ The Singleton pattern ensures only one instance of a component, in this case it 
 - Calificacion mayor a 4.5
 
 ## Sensor of phone:
+Realtime location of the user, and displays the information of the current location in a map.
 Kotlin/Flutter:
 - GPS (Location)
 
@@ -148,9 +149,11 @@ Kotlin/Flutter:
 ## Functionality that is considered smart feature
 
 ## Funtionality that allows users authentication
+- Authentication using email and password. 
 
 ## Funtionality that uses external services
 Kotlin:
 - Apple map
+
 Flutter:
 - Google Map
