@@ -11,7 +11,7 @@ This question aims to gather information in order for the app to make recomendat
 2. _Type 2:_ Which parking spots have a rating higher than 4.5 around a given location?  
 This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine. 
 3. _Type 3:_ What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
-4. In which parking lots around the user's location is it necessary to leave keys?
+4. _Type 2:_ In which parking lots around the user's location is it necessary to leave keys?
 This is a Type 2 question as it is of interest to users and should be answered by querying the analytics engine to identify parking spots that meet the given condition. Flutter - Juan Manuel Perez
 
 # Analytics pipeline
