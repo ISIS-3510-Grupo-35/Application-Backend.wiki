@@ -156,4 +156,7 @@ Additionally, to display the map and locate the user and parking lots in the And
 # Ethical video
 You can watch our video [here](https://youtu.be/Gu3sglRvu4o)
 
+# Issues
+https://github.com/ISIS-3510-Grupo-35/Application-Backend/issues?q=is%3Aopen+is%3Aissue
+
 [Back to top](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#table-of-contents)
