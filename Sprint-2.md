@@ -11,8 +11,8 @@ This question aims to gather information in order for the app to make recomendat
 2. _Type 2:_ Which parking spots have a rating higher than 4.5 around a given location?  
 This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine. 
 3. _Type 3:_ What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
-4. _Type 5_: 
-Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
+4. In which parking lots around the user's location is it necessary to leave keys?
+This is a Type 2 question as it is of interest to users and should be answered by querying the analytics engine to identify parking spots that meet the given condition. Flutter - Juan Manuel Perez
 
 # Analytics pipeline
 Before starting with the analytics pipeline, we considered the UML diagram of the entire application thinking of the different elements we would be needing. The diagram looks like this:
