@@ -154,4 +154,7 @@ As an external service, we use Firebase, a mobile application development platfo
 Show the location of the parking lots on the map as a marker.
 Additionally, to display the map and locate the user and parking lots in the Android application, we used the GCP platform, which provides access to the Google Maps API.
 
+# Ethical video
+You can watch our video [here](https://youtu.be/yOeJOvq0Ln8)
+
 [Back to top](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#table-of-contents)
