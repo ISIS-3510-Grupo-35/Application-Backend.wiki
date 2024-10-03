@@ -6,8 +6,7 @@
 5. [Ethical component reflection](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#ethical-video)
 
 # Implemented Business questions  
-1. _Type 2:_ At what time does the parking lot fill all of its availble spots?
-This question aims to gather information in order for the app to make recomendations of other parking lots for users parking later than this hour. There could also be a notification informing people at what time are most of the parking spaces being filled depending on the day of the week. 
+1. _Type 1:_ How often do users experience slow load times when searching for available parking spots? This targets performance issues related to the speed of retrieving parking spot data, a crucial aspect of user experience that can indicate server or database lag.
 2. _Type 2:_ Which parking spots have a rating higher than 4.5 around a given location?  
 This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine. 
 3. _Type 3:_ What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
