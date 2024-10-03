@@ -133,7 +133,9 @@ Currently, the application has the following functionalities:
 * View parking spots near the location
 * See parking spot details
 * Filter by highest-rated parking spots
-* View the user profile.
+* View the user profile
+* Make a reservation in a parkinglot
+* Se the details of a reservation
 
 ## Functionality that uses one sensor of the phone
 The application for Android and iOS uses the phone’s GPS to locate the user on the map. To access the location, the corresponding authorization is requested, indicating that it is necessary to show nearby parking spots and ensure the correct functioning of the application.
