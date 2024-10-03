@@ -49,7 +49,7 @@ The attribute of "isDriver" is a boolean because if the value is _true_ then it 
 |longitude|Double|
 |image|String|
 
-Both _ParkingLot _and _User _have a connection with _Review_, as a user can make a review of a parking lot. The parking lot can have zero or more reviews, and a review can only belong to one review. Likewise, the review can only belong to one user, but a user can make 0 or multiple reviews. The full list of attributes for _Review _goes as follows:
+Both _ParkingLot _and _User _have a connection with _Review_ , as a user can make a review of a parking lot. The parking lot can have zero or more reviews, and a review can only belong to one review. Likewise, the review can only belong to one user, but a user can make 0 or multiple reviews. The full list of attributes for _Review _goes as follows:
 ### Review
 |Attribute|Datatype|
 |-|-|
@@ -59,7 +59,7 @@ Both _ParkingLot _and _User _have a connection with _Review_, as a user can make
 |rate|Double|
 |review|String|
 
-_User_, is also associated with a _Reservation_, as the goal of the app is present a solution to students, staff members and visitors a solution to the parking problems they may experience. One user can make 0 or multiple reservations, but a reservation can only belong to one user. The full list of attributes for _Reservation_ goes as follows:
+_User_, is also associated with a _Reservation_ , as the goal of the app is present a solution to students, staff members and visitors a solution to the parking problems they may experience. One user can make 0 or multiple reservations, but a reservation can only belong to one user. The full list of attributes for _Reservation_ goes as follows:
 
 ### Reservation
 |Attribute|Datatype|
@@ -72,7 +72,7 @@ _User_, is also associated with a _Reservation_, as the goal of the app is prese
 |licensePlate|String|
 |status|String|
 
-In _Reservation_, the "licensePlate" is an attribute in order for the owner of the parkinglot to know the car that will be parking, and the Status is an abstract object in which there are 4 posible choices: pending, paid, cancelled, and onGoing. This abstract also applies to the status in Transaction, an object that is also associated with User. A reservation needs a transaction, and a transaction can only be associated with 1 reservation. The transaction is also associated with _User_, as part of the solution is to transfer money from one user to another. Another abstract object used in _Transaction _is _PaymentMethod _which has 3 options of payment: debitCard, creditCard, and cash. The full list of attributes for _Transaction _goes as follows:
+In _Reservation_ , the "licensePlate" is an attribute in order for the owner of the parkinglot to know the car that will be parking, and the Status is an abstract object in which there are 4 posible choices: pending, paid, cancelled, and onGoing. This abstract also applies to the status in Transaction, an object that is also associated with User. A reservation needs a transaction, and a transaction can only be associated with 1 reservation. The transaction is also associated with _User_ , as part of the solution is to transfer money from one user to another. Another abstract object used in _Transaction_ is _PaymentMethod_ which has 3 options of payment: debitCard, creditCard, and cash. The full list of attributes for _Transaction_ goes as follows:
 
 ### Transaction
 |Attribute|Datatype|
