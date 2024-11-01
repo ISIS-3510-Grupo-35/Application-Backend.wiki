@@ -3,7 +3,7 @@ For the UniPark app, we designed connectivity solutions that address the challen
 
 ### Connectivity Scenarios Managed
 
-1. **Offline Mode**: When the app detects no network connection, it switches to offline mode. In this state, users can still view previously loaded parking data from the local cache, allowing them to make informed parking choices based on recent availability. However, they won't be able to reserve spots or receive real-time updates until the connection is restored.
+1. **Offline Mode**: When the app detects no network connection, it switches to offline mode. In this state, users can still view previously loaded parking data from the local cache, allowing them to make informed parking choices based on recent availability. However, they won't be able to reserve spots or receive real-time updates until the connection is restored. The app also has some default data preinstalled, which means that the information of the most common parking lots is already downloaded with the app in case there is no connection.
 
 2. **Intermittent Connectivity**: For situations where network connection is sporadic (e.g., as users move between buildings or underground areas), the app operates in a "sync-on-availability" mode. Data is queued locally, and the app periodically attempts to sync reservations or status updates with the backend when connectivity resumes. This allows users to initiate actions that the app will complete once a stable connection is detected.
 
@@ -22,17 +22,28 @@ These solutions are designed to ensure a seamless experience, keeping users info
 # List all the functionalities and design details that you implemented for this sprint, in
 the WIKI. If you do not do this, you are not enabled to present the oral exam and
 you are going to score 0 in the deliverable and Oral Exam. This includes:
-a. List all the features that you will deliver in this sprint (including those that
-you already had in Sprint 2).
-b. Specify what are your BQs for this sprint.
-
-c. Specify what is your eventual connectivity strategy(ies).
-d. Specify what is your local storage strategy(ies).
-e. Specify what is your multi-threading strategy(ies).
-f. Specify what is your caching strategy(ies).
-
 Design detials:
 - Usage of protocls and managers for authentication. This helps the app flow better while handling authenticated user information, as it seeks to
+
+
+a. List all the features that you will deliver in this sprint (including those that
+you already had in Sprint 2).
+# List of implemented features
+Currently, the application has the following functionalities: 
+* Log in
+* Log out
+* Create a user as a driver
+* Search locations on the map
+* View parking spots near the location
+* See parking spot details
+* Filter by highest-rated parking spots
+* View the user profile
+* Make a reservation in a parkinglot
+* See the details of a reservation
+* See the detials of common parking lots in some universities while offline
+* Notification system to alert a user there are no more parking spots available for a specific parking lot
+
+b. Specify what are your BQs for this sprint.
 
 # Implemented business questions
 ## BQ from Sprint 2:
@@ -48,3 +59,50 @@ This is a Type 2 question as it is of interest to users and should be answered b
 2. Type 3: What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
 3. BQ3
 4. BQ4
+
+c. Specify what is your eventual connectivity strategy(ies).
+d. Specify what is your local storage strategy(ies).
+## Swift
+For our local storage strategies, we download basic information
+e. Specify what is your multi-threading strategy(ies).
+## Swift
+- GrandCentralDispatcher
+- Promises: Async await
+f. Specify what is your caching strategy(ies).
+
+
+### Connectivity Strategy
+Our **eventual connectivity strategies** focus on managing scenarios where the user has intermittent or no internet connection. The goal is to maintain the app’s functionality and user experience without depending on a consistent network.
+
+1. **Offline Mode**: 
+   - When the app detects no connection, it switches to offline mode. In this state, users can still access data previously fetched and stored locally (such as available parking spots or last viewed parking lot details). Attempts to make new requests (like reservations) will be queued and retried when the network is restored. This is done through the Grand Central Dispatcher to manage the queue.
+   
+2. **Retry Queue for Intermittent Connectivity**:
+   - For actions requiring immediate connectivity, such as submitting reservations, we use a retry queue. When a connection issue is detected, the app saves these actions locally, along with the intended server call. When connectivity is re-established, the app attempts to complete all queued actions in sequence, providing a smooth user experience.
+
+### Local Storage Strategy
+Our local storage strategies ensure that key information is available even without a network. We use _core data_ and _UserDefaults_ for managing local data:
+
+1. **Core Data for Persistent Data**:
+   - Core Data stores essential data like available parking spots, prices, parking lot details, and user preferences. This way, the app has cached data ready, even if offline. Data is periodically synced in the background to keep it updated. Part of the app has some parkinglots preloaded so users can still view them in case there is no connectivity but they still need to know the information of a parkinlot.
+   
+2. **UserDefaults for Lightweight Data**:
+   - Simple settings and most recently viewed parking lots, are stored in _UserDefaults_. This ensures that user-specific configurations persist without taking up much space.
+
+### Multi-threading Strategy
+To manage multi-threading effectively, we rely on Grand Central Dispatch(GCD) and Swift’s async/await syntax for asynchronous operations:
+
+1. **Grand Central Dispatch (GCD)**:
+   - GCD is used to handle background tasks like data sync with the server or saving data in Core Data. This avoids blocking the main thread and ensures a responsive user interface. For example, data fetches are handled in the background, then displayed on the main thread once complete. The GCD also manages the queue's of requests made while having connectivity and when there is no connectivity.
+   
+2. **Async/Await for Promises**:
+   - For network calls or database operations where completion handlers are required, we use Swift’s async/await syntax, which simplifies managing promises and sequential async operations. This allows smooth chaining of operations, such as fetching parking data, caching it, and then displaying it without blocking the main thread.
+
+### Caching Strategy
+Our caching strategy is implemented to reduce network requests and enhance speed, using a combination of in-memory caching and Core Data caching:
+
+1. **In-Memory Caching**:
+   - Recent or frequently accessed data, like a user’s current parking lot selection, is stored in memory. This allows instant access without querying Core Data or making network calls. We use a simple dictionary cache to store data temporarily.
+   
+2. **Core Data Caching**:
+   - Core Data serves as a persistent cache for data fetched from the network, ensuring data is available when offline and reducing redundant API calls. This data is periodically refreshed in the background, ensuring users see near-real-time data while minimizing bandwidth usage.
