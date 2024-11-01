@@ -62,12 +62,7 @@ This is a Type 2 question as it is of interest to users and should be answered b
 
 c. Specify what is your eventual connectivity strategy(ies).
 d. Specify what is your local storage strategy(ies).
-## Swift
-For our local storage strategies, we download basic information
 e. Specify what is your multi-threading strategy(ies).
-## Swift
-- GrandCentralDispatcher
-- Promises: Async await
 f. Specify what is your caching strategy(ies).
 
 
