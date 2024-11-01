@@ -1,5 +1,23 @@
 # Eventual Connectivity scenarios for UniPark
-1. 
+For the UniPark app, we designed connectivity solutions that address the challenges of intermittent and poor network conditions, as users may experience fluctuating connectivity on campus. Our goal was to ensure that the app remains usable even when connectivity is inconsistent, so users can rely on it to find parking spaces in real-time. It's important to note that the app also needs live feedback in order to work, which means that connectivity is a very big deal for us, however, we evaluated the following connectivity scenarios for the app:
+
+### Connectivity Scenarios Managed
+
+1. **Offline Mode**: When the app detects no network connection, it switches to offline mode. In this state, users can still view previously loaded parking data from the local cache, allowing them to make informed parking choices based on recent availability. However, they won't be able to reserve spots or receive real-time updates until the connection is restored.
+
+2. **Intermittent Connectivity**: For situations where network connection is sporadic (e.g., as users move between buildings or underground areas), the app operates in a "sync-on-availability" mode. Data is queued locally, and the app periodically attempts to sync reservations or status updates with the backend when connectivity resumes. This allows users to initiate actions that the app will complete once a stable connection is detected.
+
+3. **Low Bandwidth/Slow Network**: When users experience a slow network, the app prioritizes lightweight data requests, loading essential information (e.g., available spots, prices) while deferring non-critical updates like reviews. The interface will notify users with a loading indicator and delayed content messaging.
+
+### Behavior and User Experience
+
+- **Offline Mode Experience**: When users open the app with no internet, they see cached parking lot data. A notification alerts them that the data may be outdated, encouraging users to refresh the page when online. Essential actions, like making a reservation, are disabled with a tooltip explaining the need for internet access.
+
+- **Intermittent Connectivity Experience**: Actions like making a reservation are displayed as "pending" with a small icon to indicate the action will complete once reconnected. If a user closes the app before syncing, the pending actions remain queued and complete when the app is reopened with connectivity.
+
+- **Low Bandwidth Experience**: The app detects low network speed and adapts by loading essential data first, postponing larger content like images or reviews. Users are informed through a subtle "low connection" banner, indicating that only critical information is loading.
+
+These solutions are designed to ensure a seamless experience, keeping users informed and the app functional even under less-than-ideal network conditions.
 
 # List all the functionalities and design details that you implemented for this sprint, in
 the WIKI. If you do not do this, you are not enabled to present the oral exam and
