@@ -116,3 +116,5 @@ Our caching strategy is implemented to reduce network requests and enhance speed
    
 2. **Core Data Caching**:
    - Core Data serves as a persistent cache for data fetched from the network, ensuring data is available when offline and reducing redundant API calls. This data is periodically refreshed in the background, ensuring users see near-real-time data while minimizing bandwidth usage.
+
+[Back to top](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-3-deliverable#table-of-contents)
