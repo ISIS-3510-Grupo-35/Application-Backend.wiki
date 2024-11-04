@@ -1,13 +1,35 @@
 # Eventual Connectivity scenarios for UniPark
 For the UniPark app, we designed connectivity solutions that address the challenges of intermittent and poor network conditions, as users may experience fluctuating connectivity on campus. Our goal was to ensure that the app remains usable even when connectivity is inconsistent, so users can rely on it to find parking spaces in real-time. It's important to note that the app also needs live feedback in order to work, which means that connectivity is a very big deal for us, however, we evaluated the following connectivity scenarios for the app:
 
-### Connectivity Scenarios Managed
+### Eventual Connectivity Scenarios:
 
-1. **Offline Mode**: When the app detects no network connection, it switches to offline mode. In this state, users can still view previously loaded parking data from the local cache, allowing them to make informed parking choices based on recent availability. However, they won't be able to reserve spots or receive real-time updates until the connection is restored. The app also has some default data preinstalled, which means that the information of the most common parking lots is already downloaded with the app in case there is no connection.
+| **Title/ID**  | **Offline Mode** | 
+| ------------- | ------------- |
+| Event description | User is using the app and connection is lost |    
+| System response | When the app detects no network connection, it switches to offline mode. In this state, users can still view previously loaded parking data from the local cache, allowing them to make informed parking choices based on recent availability. However, they won't be able to reserve spots or receive real-time updates until the connection is restored. The app also has some default data preinstalled, which means that the information of the most common parking lots is already downloaded with the app in case there is no connection. | 
+| Possible Antipatterns | Blocked application, Non-informative message , Lost content (Blank map, user content) | 
+| Caching and retrieving strategy | Network falling back to cache | 
+| Storage type | Local > Private > Storage > Cache  | 
+| Stored data type |  | 
 
-2. **Intermittent Connectivity**: For situations where network connection is sporadic (e.g., as users move between buildings or underground areas), the app operates in a "sync-on-availability" mode. Data is queued locally, and the app periodically attempts to sync reservations or status updates with the backend when connectivity resumes. This allows users to initiate actions that the app will complete once a stable connection is detected.
 
-3. **Low Bandwidth/Slow Network**: When users experience a slow network, the app prioritizes lightweight data requests, loading essential information (e.g., available spots, prices) while deferring non-critical updates like reviews. The interface will notify users with a loading indicator and delayed content messaging.
+| **Title/ID**  | **Intermittent Connectivity** | 
+| ------------- | ------------- |
+| Event description | The user moves between buildings, underground areas, or is in locations where the connection is not stable |    
+| System response | For situations where network connection is sporadic, the app operates in a "sync-on-availability" mode. Data is queued locally, and the app periodically attempts to sync reservations or status updates with the backend when connectivity resumes. This allows users to initiate actions that the app will complete once a stable connection is detected. | 
+| Possible Antipatterns | Blocked application, Non-informative message , Lost content (Blank map, user content), Non-existent result notification | 
+| Caching and retrieving strategy | Network falling back to cache | 
+| Storage type | Local > Private > Storage > Cache | 
+| Stored data type |  | 
+
+| **Title/ID**  | **Low Bandwidth/Slow Network** | 
+| ------------- | ------------- |
+| Event description | Users experience a slow network |    
+| System response | The app prioritizes lightweight data requests, loading essential information (e.g., available spots, prices) while deferring non-critical updates like reviews. The interface will notify users with a loading indicator and delayed content messaging. | 
+| Possible Antipatterns | Blocked application, Non-informative message , Non-existent result notification | 
+| Caching and retrieving strategy | Network falling back to cache | 
+| Storage type | Local > Private > Storage > Cache | 
+| Stored data type |  | 
 
 ### Behavior and User Experience
 
@@ -19,15 +41,6 @@ For the UniPark app, we designed connectivity solutions that address the challen
 
 These solutions are designed to ensure a seamless experience, keeping users informed and the app functional even under less-than-ideal network conditions.
 
-# List all the functionalities and design details that you implemented for this sprint, in
-the WIKI. If you do not do this, you are not enabled to present the oral exam and
-you are going to score 0 in the deliverable and Oral Exam. This includes:
-Design detials:
-- Usage of protocls and managers for authentication. This helps the app flow better while handling authenticated user information, as it seeks to
-
-
-a. List all the features that you will deliver in this sprint (including those that
-you already had in Sprint 2).
 # List of implemented features
 Currently, the application has the following functionalities: 
 * Log in
@@ -42,8 +55,6 @@ Currently, the application has the following functionalities:
 * See the details of a reservation
 * See the detials of common parking lots in some universities while offline
 * Notification system to alert a user there are no more parking spots available for a specific parking lot
-
-b. Specify what are your BQs for this sprint.
 
 # Implemented business questions
 ## BQ from Sprint 2:
@@ -60,13 +71,7 @@ This is a Type 2 question as it is of interest to users and should be answered b
 3. BQ3
 4. BQ4
 
-c. Specify what is your eventual connectivity strategy(ies).
-d. Specify what is your local storage strategy(ies).
-e. Specify what is your multi-threading strategy(ies).
-f. Specify what is your caching strategy(ies).
-
-
-### Connectivity Strategy
+# Connectivity Strategy
 Our **eventual connectivity strategies** focus on managing scenarios where the user has intermittent or no internet connection. The goal is to maintain the app’s functionality and user experience without depending on a consistent network.
 
 1. **Offline Mode**: 
@@ -75,7 +80,7 @@ Our **eventual connectivity strategies** focus on managing scenarios where the u
 2. **Retry Queue for Intermittent Connectivity**:
    - For actions requiring immediate connectivity, such as submitting reservations, we use a retry queue. When a connection issue is detected, the app saves these actions locally, along with the intended server call. When connectivity is re-established, the app attempts to complete all queued actions in sequence, providing a smooth user experience.
 
-### Local Storage Strategy
+# Local Storage Strategy
 Our local storage strategies ensure that key information is available even without a network. We use _core data_ and _UserDefaults_ for managing local data:
 
 1. **Core Data for Persistent Data**:
@@ -84,7 +89,7 @@ Our local storage strategies ensure that key information is available even witho
 2. **UserDefaults for Lightweight Data**:
    - Simple settings and most recently viewed parking lots, are stored in _UserDefaults_. This ensures that user-specific configurations persist without taking up much space.
 
-### Multi-threading Strategy
+# Multi-threading Strategy
 To manage multi-threading effectively, we rely on Grand Central Dispatch(GCD) and Swift’s async/await syntax for asynchronous operations:
 
 1. **Grand Central Dispatch (GCD)**:
@@ -93,7 +98,7 @@ To manage multi-threading effectively, we rely on Grand Central Dispatch(GCD) an
 2. **Async/Await for Promises**:
    - For network calls or database operations where completion handlers are required, we use Swift’s async/await syntax, which simplifies managing promises and sequential async operations. This allows smooth chaining of operations, such as fetching parking data, caching it, and then displaying it without blocking the main thread.
 
-### Caching Strategy
+# Caching Strategy
 Our caching strategy is implemented to reduce network requests and enhance speed, using a combination of in-memory caching and Core Data caching:
 
 1. **In-Memory Caching**:
