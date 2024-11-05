@@ -6,7 +6,7 @@
 5. [Local Storage Strategy](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-3-deliverable#local-storage-strategy)
 6. [Multi-threading Strategy](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-3-deliverable#multi-threading-strategy)
 7. [Caching Strategy](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-3-deliverable#caching-strategy)
-8. [Ethical component reflection]()
+8. [Ethical component reflection](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-2#ethical-video)
 
 # Eventual Connectivity scenarios for UniPark
 For the UniPark app, we designed connectivity solutions that address the challenges of intermittent and poor network conditions, as users may experience fluctuating connectivity on campus. Our goal was to ensure that the app remains usable even when connectivity is inconsistent, so users can rely on it to find parking spaces in real-time. It's important to note that the app also needs live feedback in order to work, which means that connectivity is a very big deal for us, however, we evaluated the following connectivity scenarios for the app:
