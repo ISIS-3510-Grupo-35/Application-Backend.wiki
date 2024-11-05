@@ -20,7 +20,7 @@ For the UniPark app, we designed connectivity solutions that address the challen
 | Possible Antipatterns | Blocked application, Non-informative message , Lost content (Blank map, user content) | 
 | Caching and retrieving strategy | Network falling back to cache | 
 | Storage type | Local > Private > Storage > Cache  | 
-| Stored data type |  | 
+| Stored data type | Core Data (for essential information like parking spot details, prices, and user preferences), UserDefaults (for lightweight data like most recent parking lot view). | 
 
 
 | **Title/ID**  | **Intermittent Connectivity** | 
@@ -30,7 +30,7 @@ For the UniPark app, we designed connectivity solutions that address the challen
 | Possible Antipatterns | Blocked application, Non-informative message , Lost content (Blank map, user content), Non-existent result notification | 
 | Caching and retrieving strategy | Network falling back to cache | 
 | Storage type | Local > Private > Storage > Cache | 
-| Stored data type |  | 
+| Stored data type | Core Data, Temporary Queue Data Structure | 
 
 | **Title/ID**  | **Low Bandwidth/Slow Network** | 
 | ------------- | ------------- |
@@ -39,7 +39,7 @@ For the UniPark app, we designed connectivity solutions that address the challen
 | Possible Antipatterns | Blocked application, Non-informative message , Non-existent result notification | 
 | Caching and retrieving strategy | Network falling back to cache | 
 | Storage type | Local > Private > Storage > Cache | 
-| Stored data type |  | 
+| Stored data type | Core Data, In-Memory Cache | 
 
 ### Behavior and User Experience
 
