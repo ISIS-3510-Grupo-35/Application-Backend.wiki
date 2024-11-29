@@ -1,1 +1,41 @@
-Sprint 4 Deliverable
+# Table of contents
+1. [Selected problem](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#selected-problem)
+2. [Proposed solution](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#proposed-solution)
+3. [Revenue model](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#revenue-model)
+4. [Value proposal](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#value-proposal)
+
+# Selected problem
+We selected a problem we as students have experienced in the past and even more so in recent years, as the amount of university students reaches all time highs; available parking spots around campus. It's becoming harder to find good parking lots where the price is reasonable and you feel safe leaving your car there. There are some prefered parking lots by students, which means that by 8am, all parking spots in this location are already taken, and have been for some time, with students arriving as early as 6am in order to park here. We noticed that if a student had class later in the day (at 11 am for example) it would be imposible for him to get a parking spot there. The alternative options people know about are already taken as well because the amount of students, professors, faculty members and different people that gather on campus. So, how is someone supposed to know different parking lots available around campus, the amount of spots avaible at a certain time in campus, and how much they cost if its not trying them one by one? _Author: Tomas Angel_
+
+# Proposed solution
+Our solution, is to create a mobile app in which a person can visualize ALL of the available parking lots around campus along witht he amount of spots avaible at the moment they search for options. We would also include a detailed description of the cost of the parking lot and the amount of time the daily fee covers for a person and how much it costs per minute. Alongside our solution, we would like to give students the option of booking a parking spot at a location in a certain range of time. For example, on tuesdays I would like to park at the Santo Domingo building, and I would do so from 11am until 9pm. This booking would have to be payed up front to avoid people that never show up after a reservation. In a country such as Colombia, people aren't always true with their word, and so, if someone who booked a parking slot doesn't show up 15 minutes after the time he was supposed to be there, the slot will be open for someone else to grab it without having a refund option. _Author: Tomas Angel_
+
+# Value proposal
+Our app provides a convenient and efficient solution for campus parking by offering reserved spots for regular users, including students and faculty. Users benefit from guaranteed parking availability and the ability to plan their visit in advance, reducing the stress and time spent searching for parking. Additionally, parking lot owners gain targeted exposure through our platform, with advertising opportunities that enhance their visibility to potential customers. _Author: Tomas Angel_
+
+# Revenue model
+The revenue model for the app is centered around premium privileges, as its primary function is to simplify parking for regular campus visitors, including students and faculty. To access reserved parking spots, users will need to pay a fee for this privilege. Our model involves charging a nominal fee to users who wish to reserve a spot in advance at their preferred parking lot. Additionally, we plan to generate revenue through advertising partnerships with parking lot owners. The visibility of their parking lot in the app will be proportional to the amount they invest in advertising. Lastely, as we aim to have an app for the campus university, we could show ads of the restaurants in the area in order for people to find new places to eat. This three sources of income would be sufficient for the app to run, but our prime source would be to pay for a parking spot before hand. _Author: Tomas Angel_
+
+# Collected data
+The data we were able to collect in the development of the sprints were stored on Google Firebase, a backend service to develop mobile apps.
+For Unipark (our app), we established 5 collections in total, including Occupation (to know a parking lots occupancy and avalailable spots), Parking lots (with all the important information fo them such as address, plain fee, price per minute, opening hours, and more), Reservations (relating a user witha a parking spot, the hours he will be using it and the total cost of it), Reviews (to know people's experience using a parking lot), and finally the users of the app (with a registered email). The information gathered here helps to develop the business questions we've implemented and those that will stay in the backlog while we continue to develop the app, as we aim to eventually launch a funtional product useful for people.
+
+# Business questions
+
+### Sprint 2
+1. _Type 1:_ How often do users experience slow load times when searching for available parking spots? This targets performance issues related to the speed of retrieving parking spot data, a crucial aspect of user experience that can indicate server or database lag.
+2. _Type 2:_ Which parking spots have a rating higher than 4.5 around a given location?  
+This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine. 
+3. _Type 3:_ What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
+4. _Type 2:_ In which parking lots around the user's location is it necessary to leave keys?
+This is a Type 2 question as it is of interest to users and should be answered by querying the analytics engine to identify parking spots that meet the given condition. Flutter - Juan Manuel Perez
+
+### Sprint 3
+Type 2: How many people are benefiting from last minute free slots at parking lots during normal business hours? As part of our solution, parking spots that were reversed but the person didn't show up within the first 15 minutes of the established time of the reserve will be free for anyone to grab. With this question, we would like to know how many people use the notification system informing theres a free parking spot in normal business hours from 8AM until 5PM. Is it a feature people are using to make a reservation? Or do they just keep looking around in case they don't find any available slots? _Author: Tomas Angel_
+Type 3: What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
+Type 5: Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
+Type 2: Which parking spots have a rating higher than 4.5 around a given location? This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine. _Author: Ingrith Barbosa_
+
+### Srpint 4
+
+
