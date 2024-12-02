@@ -4,6 +4,7 @@
 3. [Revenue model](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#revenue-model)
 4. [Value proposal](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#value-proposal)
 5. [Collected data](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#collected-data)
+6. [Business questions](https://github.com/ISIS-3510-Grupo-35/Application-Backend/wiki/Sprint-4-Deliverable#business-questions)
 
 # Selected problem
 We selected a problem we as students have experienced in the past and even more so in recent years, as the amount of university students reaches all time highs; available parking spots around campus. It's becoming harder to find good parking lots where the price is reasonable and you feel safe leaving your car there. There are some prefered parking lots by students, which means that by 8am, all parking spots in this location are already taken, and have been for some time, with students arriving as early as 6am in order to park here. We noticed that if a student had class later in the day (at 11 am for example) it would be imposible for him to get a parking spot there. The alternative options people know about are already taken as well because the amount of students, professors, faculty members and different people that gather on campus. So, how is someone supposed to know different parking lots available around campus, the amount of spots avaible at a certain time in campus, and how much they cost if its not trying them one by one? _Author: Tomas Angel_
