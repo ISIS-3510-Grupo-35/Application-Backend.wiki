@@ -92,4 +92,4 @@ For the UniPark app, we designed connectivity solutions that address the challen
 
 
 # Ethics video
-Click here to access the ethics video
+Click [here](https://youtu.be/bovpL3wmNNg) to access the ethics video
