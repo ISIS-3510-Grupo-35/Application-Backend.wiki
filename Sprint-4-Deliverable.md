@@ -120,6 +120,9 @@ Our caching strategy is implemented to reduce network requests and enhance speed
 # Micro-optimizations and profiling tools
 
 ## Swift
+
+### Profiling before micro-optimizations
+It’s important to mention that we experienced severe problems with the first version of the app we had. Which is why we decided to make a second version. In repositories there is the first version of our app called ‘Aplicacion-Swift’, but for this sprint we worked on the one that says ‘Aplicacion-SwiftV2’.
 After running the app with the Instruments (Apples own profiling tool), we were able to notice several things from the CPU usage, GPU usage, the different calls it makes to local storage and the repository, and more. The profiling was made on a real device. We simulated the use of the app for a minute, interacting with different views and making different calls to the back end like logging into the app and logging out. The following image is from the Activity monitor instrument.
 
 <img width="1094" alt="Screenshot 2024-12-02 at 10 05 09 PM" src="https://github.com/user-attachments/assets/e7fcb23b-a73f-4a29-9d00-fef9783264a0">
@@ -148,7 +151,9 @@ The GPU instrument analyzes the graphic performance of the app, including how mu
 
 Last but not least, we use different strategies for handling threads, such as promises and the Grand Central Dispatcher. This can be seen from the Time Profiler which is the instrument that helps profile the different threads. The image shows a generally good use of the threads but there are occasional spikes on the different CPU’s that are being used when interacting with the map. This is the main concern done from this first profiling and an aspect in which we will start to implement micro-optimizations.
 
-
+### Micro-Optmizations
+The first component to edit and implement a micro-optimization was in the 'ListingMapView' which was the main cause of the CPU load and heap to increase significantly. 
+<img width="436" alt="Screenshot 2024-12-02 at 11 28 50 PM" src="https://github.com/user-attachments/assets/f5969fcc-c1cd-43e5-b0a0-9976782f24ad">
 
 ## Flutter
 We used the Flutter Profiler tool to analyze the app performance. Throughout the course we tried to use the most type of micro-optimizationd and best practices. So when analyzing the code we didn´t had to make many micro-optimizations. The results of our profiling where the following:
