@@ -142,6 +142,11 @@ The memory chart shows a moderate total memory usage of 81.65 MB, with an RSS (R
 
 ### Map View:
 
+##### UI:
+
+![image](https://github.com/user-attachments/assets/0ce915fe-7585-4180-9715-13f60d1f0c16)
+
+
 ##### Memory:
 
 ![image](https://github.com/user-attachments/assets/1aa55184-3153-46be-8dda-f28b3cf04559)
