@@ -38,9 +38,50 @@ This is a Type 2 question as it is of interest to users and should be answered b
 3. _Type 5_: Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times?
 4. _Type 2_: Which parking spots have a rating higher than 4.5 around a given location? This is a Type 2 question as it is useful for users and is answered directly within the app. To answer it, a filtering process must be performed by the analytics engine. _Author: Ingrith Barbosa_
 
-### Srpint 4
+### Sprint 4
 1. Type 5: Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times? _Author: Tomas Angel_
 2.
+
+# Eventual Connectivity:
+
+For the UniPark app, we designed connectivity solutions that address the challenges of intermittent and poor network conditions, as users may experience fluctuating connectivity on campus. Our goal was to ensure that the app remains usable even when connectivity is inconsistent, so users can rely on it to find parking spaces in real-time. It's important to note that the app also needs live feedback in order to work, which means that connectivity is a very big deal for us, however, we evaluated the following connectivity scenarios for the app:
+
+### Eventual Connectivity Scenarios:
+
+| **Title/ID**  | **Offline Mode** | 
+| ------------- | ------------- |
+| Event description | User is using the app and connection is lost |    
+| System response | When the app detects no network connection, it switches to offline mode. In this state, users can still view previously loaded parking data from the local cache, allowing them to make informed parking choices based on recent availability. However, they won't be able to reserve spots or receive real-time updates until the connection is restored. The app also has some default data preinstalled, which means that the information of the most common parking lots is already downloaded with the app in case there is no connection. | 
+| Possible Antipatterns | Blocked application, Non-informative message , Lost content (Blank map, user content) | 
+| Caching and retrieving strategy | Network falling back to cache | 
+| Storage type | Local > Private > Storage > Cache  | 
+| Stored data type | Core Data (for essential information like parking spot details, prices, and user preferences), UserDefaults (for lightweight data like most recent parking lot view). | 
+
+
+| **Title/ID**  | **Intermittent Connectivity** | 
+| ------------- | ------------- |
+| Event description | The user moves between buildings, underground areas, or is in locations where the connection is not stable |    
+| System response | For situations where network connection is sporadic, the app operates in a "sync-on-availability" mode. Data is queued locally, and the app periodically attempts to sync reservations or status updates with the backend when connectivity resumes. This allows users to initiate actions that the app will complete once a stable connection is detected. | 
+| Possible Antipatterns | Blocked application, Non-informative message , Lost content (Blank map, user content), Non-existent result notification | 
+| Caching and retrieving strategy | Network falling back to cache | 
+| Storage type | Local > Private > Storage > Cache | 
+| Stored data type | Core Data, Temporary Queue Data Structure | 
+
+| **Title/ID**  | **Low Bandwidth/Slow Network** | 
+| ------------- | ------------- |
+| Event description | Users experience a slow network |    
+| System response | The app prioritizes lightweight data requests, loading essential information (e.g., available spots, prices) while deferring non-critical updates like reviews. The interface will notify users with a loading indicator and delayed content messaging. | 
+| Possible Antipatterns | Blocked application, Non-informative message , Non-existent result notification | 
+| Caching and retrieving strategy | Network falling back to cache | 
+| Storage type | Local > Private > Storage > Cache | 
+| Stored data type | Core Data, In-Memory Cache | 
+
+
+# Local Storage Strategies:
+
+# Multi-Threading Strategies:
+
+# Caching Strategies:
 
 # Micro-optimizations and profiling tools
 
