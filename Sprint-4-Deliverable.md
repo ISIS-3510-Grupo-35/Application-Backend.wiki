@@ -266,5 +266,36 @@ The memory we can see that increases as it has a cache of the images and it incr
 
 Regarding the use of threads, the only use of threads is in the main thread as we only uses Futures.
 
+# List of implemented features
+Currently, the application has the following functionalities: 
+* Log in
+* Log out
+* Create a user as a driver or parking lot owner
+* Search locations on the map
+* View parking spots near the location
+* See parking spot details
+* Filter by highest-rated parking spots
+* View the user profile
+* Make a reservation in a parkinglot
+* Se the details of a reservation
+
+## Functionality that uses one sensor of the phone
+The application for Android and iOS uses the phone’s GPS to locate the user on the map. To access the location, the corresponding authorization is requested, indicating that it is necessary to show nearby parking spots and ensure the correct functioning of the application.
+
+## Functionality that answers type 2 question
+To answer one of the type 2 questions, we added the functionality to filter the list of parking spots by those that are highest rated. This filter allows users to view only parking spots with a rating higher than 4.5. This result is displayed directly in the application and can be accessed by the client without needing to perform additional operations. 
+
+## Functionality that is considered smart feature
+Flutter:
+- Show Pop-up if near the parking spot to save the car and when near pop up showing to leave.
+
+## Funtionality that allows users authentication
+The functionality that enables user authentication is achieved through the Firebase Authentication platform. It allows users to create an account with an email and password and access the application's features using these credentials.
+
+## Funtionality that uses external services
+As an external service, we use Firebase, a mobile application development platform by Google that offers powerful features for building, managing, and improving applications. Some of the standout features of the Google Firebase platform include databases, authentication, push notifications, analytics, file storage, and more. Specifically for our application, we have deployed the database in Firebase Firestore, utilize the authentication service, and will address business questions through the analytics engine it provides.
+Show the location of the parking lots on the map as a marker.
+Additionally, to display the map and locate the user and parking lots in the Android application, we used the GCP platform, which provides access to the Google Maps API.
+
 # Ethics video
 Click [here](https://youtu.be/bovpL3wmNNg) to access the ethics video
