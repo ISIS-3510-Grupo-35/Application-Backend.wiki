@@ -139,7 +139,9 @@ The shader compilation in the earlier chart is the primary cause of the signific
 
 The memory chart shows a moderate total memory usage of 81.65 MB, with an RSS (Resident Set Size) of 135.35 MB, indicating additional overhead beyond explicit allocations. The Dart/Flutter memory is relatively low at 6.37 MB, while native memory (14.37 MB) and graphics memory (14.09 MB) suggest preloaded assets or system-level integrations. The code memory is notably high at 30.95 MB, which could be due to debug symbols or extensive compiled instructions. Both Raster Layer and Raster Picture show 0 B, indicating no active graphical rendering. Java and stack memory are minimal, at 4.11 MB and 528 KB, respectively. Overall, the app appears idle with no significant rendering or memory spikes but shows areas for potential optimization, particularly in code memory and native integrations.
 
-##### Threds:
+##### Threads:
+
+Regarding the use of threads, the only use of threads is in the main thread as we only uses Futures.
 
 ### Map View:
 
@@ -154,6 +156,7 @@ The memory chart shows a moderate total memory usage of 81.65 MB, with an RSS (R
 
 ##### Threads:
 
+Regarding the use of threads, the only use of threads is in the main thread as we only uses Futures.
 
 ### Search and reservation:
 
@@ -180,6 +183,7 @@ The memory chart shows a moderate total memory usage of 81.65 MB, with an RSS (R
 
 ##### Threads:
 
+Regarding the use of threads, the only use of threads is in the main thread as we only uses Futures.
 
 # Ethics video
 Click [here](https://youtu.be/bovpL3wmNNg) to access the ethics video
