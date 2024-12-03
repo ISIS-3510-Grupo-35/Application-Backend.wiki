@@ -200,27 +200,16 @@ Regarding the use of threads, the only use of threads is in the main thread as w
 
 ##### UI:
 
+
+On the UI of the Search and reservation we can see that the bars that are red and show alerts are caused because of the loading and rendering of images, even though it causes an alert this is an async process that has a loasing screen on the list view tile. Therefore the user just experiences lag on the load of the image, but can use the app normally.
+
 ![image](https://github.com/user-attachments/assets/cbdf2e99-2d7d-4d04-acbb-737e871a4072)
 
 ##### Memory:
 
-On the UI of the Search and reservation we can see that the bars that are red and show alerts are caused because of the loading and rendering of images, even though it causes an alert this is an async process that has a loasing screen on the list view tile. Therefore the user just experiences lag on the load of the image, but can use the app normally.
+The memory we can see that increases as it has a cache of the images and it increases to 293.94, but we can see that when we change of view to reservations as they are cahced there isnt request made and the memory lowers.
 
 ![image](https://github.com/user-attachments/assets/76ac5bcf-bdf4-4467-b17a-e1010ed2a450)
-
-##### Threads:
-
-Regarding the use of threads, the only use of threads is in the main thread as we only uses Futures.
-
-### Profile:
-
-##### UI:
-
-![image](https://github.com/user-attachments/assets/e52397ba-9dd3-45cc-82f9-a33064ceaaae)
-
-##### Memory:
-
-![image](https://github.com/user-attachments/assets/4ed31622-1f64-40d1-bc76-77331fee55cb)
 
 ##### Threads:
 
