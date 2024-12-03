@@ -79,9 +79,43 @@ For the UniPark app, we designed connectivity solutions that address the challen
 
 # Local Storage Strategies:
 
+Our local storage strategies ensure that key information is available even without a network. We use _core data_ and _UserDefaults_ for managing local data:
+
+1. **Core Data for Persistent Data**:
+   - Core Data stores essential data like available parking spots, prices, parking lot details, and user preferences. This way, the app has cached data ready, even if offline. Data is periodically synced in the background to keep it updated. Part of the app has some parkinglots preloaded so users can still view them in case there is no connectivity but they still need to know the information of a parkinlot.
+   
+2. **UserDefaults for Lightweight Data**:
+   - Simple settings and most recently viewed parking lots, are stored in _UserDefaults_. This ensures that user-specific configurations persist without taking up much space.
+
+3. **SharedPreferences for User Credentials**:
+- We saved the user credentials to the FireBase API, so if the users close the app, if they initialy logged in successfully they dont need to login again.
+
 # Multi-Threading Strategies:
 
+To manage multi-threading effectively, we rely on Grand Central Dispatch(GCD) and Swift’s async/await syntax for asynchronous operations:
+
+1. **Grand Central Dispatch (GCD)**:
+   - GCD is used to handle background tasks like data sync with the server or saving data in Core Data. This avoids blocking the main thread and ensures a responsive user interface. For example, data fetches are handled in the background, then displayed on the main thread once complete. The GCD also manages the queue's of requests made while having connectivity and when there is no connectivity.
+   
+2. **Async/Await for Promises**:
+   - For network calls or database operations where completion handlers are required, we use Swift’s async/await syntax, which simplifies managing promises and sequential async operations. This allows smooth chaining of operations, such as fetching parking data, caching it, and then displaying it without blocking the main thread.
+
+3. 2. **Async/Await for Futures**:
+   - For network calls or database operations where completion handlers are required, we use Flutter’s async/await syntax, which simplifies managing promises and sequential async operations. This allows smooth chaining of operations, such as fetching parking data, caching it, and then displaying it without blocking the main thread.
+
 # Caching Strategies:
+
+Our caching strategy is implemented to reduce network requests and enhance speed, using a combination of in-memory caching and Core Data caching:
+
+1. **In-Memory Caching**:
+   - Recent or frequently accessed data, like a user’s current parking lot selection, is stored in memory. This allows instant access without querying Core Data or making network calls. We use a simple dictionary cache to store data temporarily.
+   
+2. **Core Data Caching**:
+   - Core Data serves as a persistent cache for data fetched from the network, ensuring data is available when offline and reducing redundant API calls. This data is periodically refreshed in the background, ensuring users see near-real-time data while minimizing bandwidth usage.
+
+3. **Image Fallback to network**:
+- 
+
 
 # Micro-optimizations and profiling tools
 
