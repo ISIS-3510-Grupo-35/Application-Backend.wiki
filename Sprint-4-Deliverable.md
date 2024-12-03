@@ -40,7 +40,28 @@ This is a Type 2 question as it is of interest to users and should be answered b
 
 ### Sprint 4
 1. Type 5: Which parking lots around campus are most frequently booked during peak hours (e.g., 6:30 am to 9:30 am), and how can we optimize pricing or introduce incentives to encourage students to use alternative parking lots during these times? _Author: Tomas Angel_
-2.
+2. What percentage of users utilize the app's online reservation system to book parking spots in a day? This information is useful to analyze if the users are using the functionality or if it should be removed.
+3. How frequently do users update or modify their reservations? This question is aimed at analyzing user engagement with the flexibility of the booking system, providing insights on whether additional features or adjustments are needed to improve usability.
+
+# Implemented Features:
+### Sprint 2:
+Log in
+Log out
+Create a user as a driver
+Search locations on the map
+View parking spots near the location
+See parking spot details
+Filter by highest-rated parking spots
+### Sprint 3:
+View the user profile
+Make a reservation in a parkinglot
+See the detials of common parking lots in some universities while offline
+Notification system to alert a user there are no more parking spots available for a specific parking lot
+### Sprint 4:
+See the details of a reservation
+Add budget
+Modify reservation
+
 
 # Eventual Connectivity:
 
