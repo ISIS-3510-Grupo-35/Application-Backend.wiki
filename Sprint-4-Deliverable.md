@@ -120,6 +120,34 @@ Our caching strategy is implemented to reduce network requests and enhance speed
 # Micro-optimizations and profiling tools
 
 ## Swift
+After running the app with the Instruments (Apples own profiling tool), we were able to notice several things from the CPU usage, GPU usage, the different calls it makes to local storage and the repository, and more. The profiling was made on a real device. We simulated the use of the app for a minute, interacting with different views and making different calls to the back end like logging into the app and logging out. The following image is from the Activity monitor instrument.
+
+<img width="1094" alt="Screenshot 2024-12-02 at 10 05 09 PM" src="https://github.com/user-attachments/assets/e7fcb23b-a73f-4a29-9d00-fef9783264a0">
+
+
+For starters, we can see from the image above the CPU usage during the entire test. There is a spike in the CPU usage when the app is starting, as it looks for the information  in the device and then falls for backend updates. This could explain the peak usage of 350.2% of the CPU total load. After that, the usage comes down for a while but then it has another spike although not as big as when the app first starts. This happened during the log out and log in of the app. The lowest it came down to was 31.7% of the CPU total load.
+The following image is from the Thermal State instrument:
+
+<img width="1096" alt="Screenshot 2024-12-02 at 10 05 28 PM" src="https://github.com/user-attachments/assets/0b0a6a9f-e944-467a-8f87-66b005425775">
+
+This instrument tells if the device is at normal operating temperatures, and there's no need for any corrective action on the app by overheating. The thermal state of the phone is always staying in normal which is already a good sign.
+The following image is from the Allocations instrument:
+
+<img width="964" alt="Screenshot 2024-12-02 at 10 23 58 PM" src="https://github.com/user-attachments/assets/0fc2d6dc-8668-4597-b2c6-2d2e23560d14">
+
+
+‘Allocations’ analyzes the memory life-cycle of the process allocated blocks. It tracks the size and number of all heap and anonymous virtual memory (VM) allocations and organizes them by category. From what is seen on the image, there is some sort of  jigsaw pattern in the heap use, having spikes in use, maintaining it, and then dropping it. There is however, on spike bigger than the rest and this happened while interacting with the map, probably because there is a need for the app to load more places in the map as you navigate through it to different spots. The highest usage here, was 200.4 mB, which is considerable for a phone and could improve.
+The following image is from the GPU instrument:
+
+<img width="889" alt="Screenshot 2024-12-02 at 10 44 59 PM" src="https://github.com/user-attachments/assets/623c257b-f5e4-49e4-98a1-ea9f03f798aa">
+
+
+The GPU instrument analyzes the graphic performance of the app, including how much does some elements overlap with each other. The image above presents several segments in which the GPU is in full use for several parts. This specially happened during the use of the map and exploring the surroundings of it as well. A cool feature from the profiling tool is the analysis done for the chip the phone has, which in this case is the A14. It breaks the analysis done in 3 aspects; the vertex stage which processes the individual vertices of a 3D model, the fragment stage which processes fragments or potential pixels on the screen that result from rasterizing the primitives (like triangles) defined by vertices, and the compute workloads which refer to general-purpose computations on the GPU that don't necessarily fit into the traditional rendering pipeline (vertex and fragment). From what the graph shows, there is a lot of room for improvement on the GPU as it can sometime be overdrawing for some of the views in the app.
+
+<img width="1039" alt="Screenshot 2024-12-02 at 11 00 56 PM" src="https://github.com/user-attachments/assets/92c02512-4521-4856-ba48-11d19e466f93">
+
+Last but not least, we use different strategies for handling threads, such as promises and the Grand Central Dispatcher. This can be seen from the Time Profiler which is the instrument that helps profile the different threads. The image shows a generally good use of the threads but there are occasional spikes on the different CPU’s that are being used when interacting with the map. This is the main concern done from this first profiling and an aspect in which we will start to implement micro-optimizations.
+
 
 
 ## Flutter
