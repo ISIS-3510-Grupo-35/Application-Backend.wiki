@@ -153,6 +153,7 @@ Last but not least, we use different strategies for handling threads, such as pr
 
 ### Micro-Optmizations
 The first component to edit and implement a micro-optimization was in the 'ListingMapView' which was the main cause of the CPU load and heap to increase significantly. 
+
 <img width="436" alt="Screenshot 2024-12-02 at 11 28 50 PM" src="https://github.com/user-attachments/assets/f5969fcc-c1cd-43e5-b0a0-9976782f24ad">
 
 ## Flutter
