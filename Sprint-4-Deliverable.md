@@ -177,6 +177,36 @@ The first component to edit and implement a micro-optimization was in the 'Listi
 
 <img width="436" alt="Screenshot 2024-12-02 at 11 28 50 PM" src="https://github.com/user-attachments/assets/f5969fcc-c1cd-43e5-b0a0-9976782f24ad">
 
+Here we centralizes the animation logic and it improves readability as the animation is used several times along different views as well.
+
+<img width="501" alt="Screenshot 2024-12-02 at 11 32 25 PM" src="https://github.com/user-attachments/assets/366286ee-e6cc-4547-81e4-55b459a466d9">
+
+The second micro-optimization is on the map markers for each location.
+In the original implementation, the Map view uses a ForEach loop with id: \.self to identify each item in the listings array. While this approach works if the Listing model conforms to both Identifiable and Hashable, it can introduce ambiguity. By relying on the entire object (\ .self) for identification, the code becomes less type-safe and harder to maintain if the data model evolves. Additionally, the inline logic for creating Marker elements is tightly coupled with the ForEach loop. This not only clutters the Map code but also makes it harder to reuse marker-related functionality elsewhere in the app.
+
+<img width="513" alt="Screenshot 2024-12-02 at 11 38 59 PM" src="https://github.com/user-attachments/assets/e3470fa2-51d7-4ce8-b8f2-43cbc52756bc">
+
+The optimized version addresses these issues by explicitly tying the ForEach loop to the id property of the Listing model. This ensures that the loop identifies each item directly by its unique identifier, improving type safety and reducing potential ambiguity. Moreover, the creation of the Marker elements is encapsulated in a separate MarkerView component. This modular approach separates concerns, making the main Map view easier to read and maintain while allowing marker-related logic to evolve independently.
+By extracting the marker creation logic into a reusable MarkerView, the code gains flexibility and scalability. If the app requires customizations to the markers, such as adding icons, styles, or interactions, these changes can now be made in one centralized location without modifying the Map code. This separation not only improves readability but also streamlines the development process, making the codebase more robust and easier to extend in the future. Ultimately, these changes enhance both the maintainability and usability of the ListingMapView component.
+
+<img width="505" alt="Screenshot 2024-12-02 at 11 37 13 PM" src="https://github.com/user-attachments/assets/f1513a00-4cf6-431c-99a3-0e7f4b808da4">
+
+The third micro-optimization is done on the profile view, as the rendering of components was slow while making the different calls to the server.
+The explicit initializer in the ProfileView struct can be removed. Since the authManager property is already defined as a parameter with @ObservedObject, SwiftUI automatically generates a suitable initializer. Removing the explicit init reduces boilerplate code.
+
+<img width="294" alt="Screenshot 2024-12-02 at 11 44 36 PM" src="https://github.com/user-attachments/assets/2105c7ff-e811-48a7-aaf5-83d321c1ef56">
+
+We also reused the ProfileOptionRowView for Common Options
+The profile option rows can be created dynamically using an array of option details. This reduces repetition and allows easy modifications if more options are added later.
+
+<img width="522" alt="Screenshot 2024-12-02 at 11 46 35 PM" src="https://github.com/user-attachments/assets/9f9e0c97-4538-4f41-937f-7d5ef99eeb36">
+
+We separated it into its own component by doing the following:
+
+<img width="488" alt="Screenshot 2024-12-02 at 11 56 20 PM" src="https://github.com/user-attachments/assets/5e84b42d-8584-4180-a869-da9e7ba28da1">
+
+Makes the code more scalable and avoids hardcoding repetitive UI elements.
+
 ## Flutter
 We used the Flutter Profiler tool to analyze the app performance. Throughout the course we tried to use the most type of micro-optimizationd and best practices. So when analyzing the code we didn´t had to make many micro-optimizations. The results of our profiling where the following:
 
