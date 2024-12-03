@@ -123,6 +123,8 @@ Our caching strategy is implemented to reduce network requests and enhance speed
 
 
 ## Flutter
+We used the Flutter Profiler tool to analyze the app performance. Throughout the course we tried to use the most type of micro-optimizationd and best practices. So when analyzing the code we didn´t had to make many micro-optimizations. The results of our profiling where the following:
+Login Views:
 
 
 # Ethics video
