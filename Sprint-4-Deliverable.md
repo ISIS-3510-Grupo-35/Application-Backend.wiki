@@ -100,7 +100,7 @@ To manage multi-threading effectively, we rely on Grand Central Dispatch(GCD) an
 2. **Async/Await for Promises**:
    - For network calls or database operations where completion handlers are required, we use Swift’s async/await syntax, which simplifies managing promises and sequential async operations. This allows smooth chaining of operations, such as fetching parking data, caching it, and then displaying it without blocking the main thread.
 
-3. 2. **Async/Await for Futures**:
+3. **Async/Await for Futures**:
    - For network calls or database operations where completion handlers are required, we use Flutter’s async/await syntax, which simplifies managing promises and sequential async operations. This allows smooth chaining of operations, such as fetching parking data, caching it, and then displaying it without blocking the main thread.
 
 # Caching Strategies:
@@ -114,7 +114,7 @@ Our caching strategy is implemented to reduce network requests and enhance speed
    - Core Data serves as a persistent cache for data fetched from the network, ensuring data is available when offline and reducing redundant API calls. This data is periodically refreshed in the background, ensuring users see near-real-time data while minimizing bandwidth usage.
 
 3. **Image Fallback to network**:
-- 
+-  When an image is requested, the system first checks the local cache. If the image is not available in the cache (cache miss), the system then makes a request to the origin server or a predefined backup network source to retrieve the image. Once the image is retrieved from the network, it is usually added to the cache so that subsequent requests can be served faster and reduce future reliance on the network.
 
 
 # Micro-optimizations and profiling tools
