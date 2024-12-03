@@ -170,6 +170,7 @@ Regarding the use of threads, the only use of threads is in the main thread as w
 
 ##### Threads:
 
+Regarding the use of threads, the only use of threads is in the main thread as we only uses Futures.
 
 ### Profile:
 
