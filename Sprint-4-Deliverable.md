@@ -127,13 +127,13 @@ We used the Flutter Profiler tool to analyze the app performance. Throughout the
 
 ### Login View:
 
-UI:
+##### UI:
 
 ![image](https://github.com/user-attachments/assets/0ff1c835-102b-475f-a3ed-f658ea71d4d9)
 
 The shader compilation in the earlier chart is the primary cause of the significant spike and associated jank. This often occurs during the first render of certain elements or when new shaders are created dynamically at runtime. Specifically becuase the image that is been rendered comes from src from a png. This can be an improvement to the code as the image is only used at this starting page.
 
-Memory:
+##### Memory:
 
 ![image](https://github.com/user-attachments/assets/43e806c4-6ac5-4e63-bcdb-8e9b5b1015d3)
 
@@ -141,6 +141,11 @@ The memory chart shows a moderate total memory usage of 81.65 MB, with an RSS (R
 
 
 ### Map View:
+
+##### Memory:
+
+![image](https://github.com/user-attachments/assets/1aa55184-3153-46be-8dda-f28b3cf04559)
+
 
 ### Search and reservation:
 
