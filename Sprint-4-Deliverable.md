@@ -181,10 +181,14 @@ Regarding the use of threads, the only use of threads is in the main thread as w
 
 ##### UI:
 
+The Map view loads after the login, as we can see on the UI Performance graph we can see that the times are below 17 ms which are expected on a Flutter app.
+
 ![image](https://github.com/user-attachments/assets/0ce915fe-7585-4180-9715-13f60d1f0c16)
 
 
 ##### Memory:
+
+In terms of the memory we can see a slightly increase in the memory consumption, this is caused because after the loginm there is a load of the the information of the parking lots, we can see it increases to 271.32 MB.
 
 ![image](https://github.com/user-attachments/assets/1aa55184-3153-46be-8dda-f28b3cf04559)
 
@@ -199,6 +203,8 @@ Regarding the use of threads, the only use of threads is in the main thread as w
 ![image](https://github.com/user-attachments/assets/cbdf2e99-2d7d-4d04-acbb-737e871a4072)
 
 ##### Memory:
+
+On the UI of the Search and reservation we can see that the bars that are red and show alerts are caused because of the loading and rendering of images, even though it causes an alert this is an async process that has a loasing screen on the list view tile. Therefore the user just experiences lag on the load of the image, but can use the app normally.
 
 ![image](https://github.com/user-attachments/assets/76ac5bcf-bdf4-4467-b17a-e1010ed2a450)
 
